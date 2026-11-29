@@ -8231,3 +8231,5 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - Tombol Deposit/Swap/Enable one-click sempat DISABLED karena ada queue eth_sendTransaction menggantung (state "Swapping…") — setelah tx dikirim status perlu diverifikasi ulang (reload belum konfirmasi).
 - Poin: 0.1 poin per $1 realised; roulette 500 poin/spin (hadiah 10/30 USDC real, AirPods Max).
 - Catatan infra: Playwright chromium-1248 DIHAPUS → naik ke chromium-1255 (path gama/firing_daily.py sudah di-update). Chrome CDP 9222 harus dihidupkan manual: DISPLAY=:99 chromium-1255 --remote-debugging-port=9222 --user-data-dir=/tmp/chrome-cron-persist.
+- Zayro lanjutan (29 Nov): deposit 0.01 ETH → **100.00 USDC** masuk (UI). One-click trading: tanda tangan EIP-712 `Zayro SessionKeyManager` v2 (domain 0x33afd864…2826, sessionKey 0x54ece8…afaa) diterima → tombol "Enable one-click trading" hilang. Order test BTC-PERP margin 10 USDC: tombol "Buy / Long BTC" diklik tapi **Positions masih 0** (banner "orders take longer than usual"), belum tercatat.
+- Belum: swap ETH→USDC plafon harian, perp open/close untuk poin, roulette (butuh 500 poin).
