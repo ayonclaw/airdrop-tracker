@@ -8236,3 +8236,4 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - Zayro hasil akhir sesi (29 Nov): BTC-PERP LONG margin 10 USDC dibuka → **Positions · 1**, lalu CLOSE → **Positions · 0**, saldo 90 → **98.63 USDC** (realised +8.63). Belum ada tx on-chain untuk perp (off-chain, gaya Hyperliquid).
 - Poin: halaman /points bilang "Trading points **paused** while the roulette promotion runs". Missions: **+100 poin** sekali untuk first settled trade, referral 20% poin trader + 30%. Roulette: 500 poin/spin.
 - Kendala: connect wallet di route /points tidak auto (modal MetaMask tidak muncul di halaman itu) → poin belum kebaca ("—").
+- FEG (agentfeg.xyz) FINAL 29 Nov 2026: pool **tidak pernah buka** (`openedAt()=0`), FILL_DEADLINE 17 Nov 16:00 UTC (lewat 12 hari), `bookedFegOf(wallet)=0`, `FEG.balanceOf=0` → booking hangus. Cron 8b677730bea6 DIHAPUS, script diarsipkan ke scripts/_deleted/feg/.
