@@ -10,6 +10,7 @@
 - **Pear Clips:** tetap 0/2 (butuh video clip, tidak dibuat run ini). Milestone lain semua gate referral/post-count (0/5, 0/3 dst) -> tidak ada claim manual yang tersedia.
 - **Account:** Osborn (@osbornrdx) | Referral: rewards.pear.trade/r/osbornrdx
 - **Status:** ✅ DONE — daily claimed + 1 Pear Post submitted.
+- **Update 2026-12-03 09:55 WIB:** daily streak claimed via `pear_daily.py` follow-up (Privy/X OAuth login needed re-auth — session was `401 UNAUTHENTICATED`; fixed with per-page CDP `Network.setUserAgentOverride` UA Chrome desktop, then real-mouse click on `Izinkan aplikasi`). Streak **1 → 2 days** (cycleDay 1 → 2), claim **+81 pearls**, `claimedToday: true`, `lastClaimYmd: 2026-12-03`. Endpoint `GET https://temp.pear.trade/api/streak` = proof.
 - **Last run (2026-11-25 09:xx WIB):** daily claim ✅ — streak 2d → 3d, points 19.499 → 19.586 (+87), rank #14087.
 
 ## Squeekchain Squeek NFT Stake (Sepolia) — ✅ STAKED <!-- aydrop:done -->
