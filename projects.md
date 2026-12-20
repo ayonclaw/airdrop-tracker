@@ -8251,4 +8251,9 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **Inkubit whitelist** (inkubit.xyz): terdaftar — POST supabase whitelist HTTP 201, username `osbornrdx`, wallet `0x8CCE…282D` (comment_link null).
 - **Ink Shades whitelist** (inkshades.xyz/apply): terdaftar — POST /api/register ok:true entry **17994** (verified GET registered:true).
 - Skip: Yello Genesis (404 /wl), Hood Pixel Punks (whitelist closed).
-- Belum: MPC Unity (Vercel checkpoint 429), Flip Banana, Goblin Verse, Liber Season 1, Alphio Christmas — sisa antrian pending utk executor.
+- Sisa antrian 20 Des sudah diproses 21 Des: RHW + Goblin Verse ✅; Flip Banana / Liber / Alphio / Callfare skip (<80); MPC Unity duplikat #50 + Vercel checkpoint 429.
+
+## @airdropfind executor v2 — 21 Dec 2026 (run 03:01 WIB)
+- **RHW — Robin Hood Wrestling** (rhwrestling.xyz): tryout application terkirim — X promo https://x.com/osbornrdx/status/2134743897838686344 (mention @playrhw) + POST /api/applications → HTTP 201 `{"received":true}`; wallet 0x8CCE…282D, handle @osbornrdx, ring name "The Bell Ringer". /api/contract-check → approved:false (masih review). Founding contract FREE (1/1,111), mint wrestler nanti diskon 50% (harga TBA). Chain: Robinhood Chain. Skor 93.
+- **Goblin Verse** (goblinversenft.xyz): NextAuth X OAuth (@osbornrdx) → follow @GoblinVerseNFT ✅, like ✅ (FavoriteTweet Done), repost ✅ (RT 2134747317576286546), reply tag 2 teman https://x.com/osbornrdx/status/2134745458392391745 → POST /api/whitelist HTTP 201 `status:pending`, mintPrice 0.0007 ETH, submittedAt 2026-12-20T20:27:39Z, wallet 0x8CCE…282D. 2222 NFT di Ethereum, akun X biru 1.848 f. Skor 83.
+- Skip (<80): Flip Banana (skor 78 — TanStack server-fn + X OAuth, akun 5 hari), Liber Season 1 (45), Alphio Christmas (50), Callfare (52), MPC Unity (duplikat #50 + Vercel 429).
