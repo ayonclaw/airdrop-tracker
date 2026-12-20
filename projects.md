@@ -8243,3 +8243,12 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - Zayro missions yang TIDAK bisa diverifikasi: post X (300), quote (300), reply (150) — `POST /api-giwa/missions/claim` balas 200 tapi `done:false`; verifikator mereka butuh akun X ter-link ke wallet (tombol OAuth tidak ada di UI).
 - MORALUE (moralume.fun, GIWA 91342, Ammora SDK launchpad) 30 Nov 2026: token LAUNCHED — "Ayon Degen Index" ($AYDX) `0x399299b89db3D8DB51B87d25c0034fb32a89D49F`, tx `0xa51856127771b7620703848533b642e46ebfcd292f4897aa71ab228ea77866eb` (factory `0x35353a2Dab7426EcCAe6f5FB267702a542ab68fA`, gas 1.753.919, status 1). Portfolio: LAUNCHED 1, FEES TO CLAIM 0.0332 WETH, wallet 0.2659 ETH + 0.05 WETH. Buy di curve BELUM jalan (klik Buy tidak meng-enqueue tx). Bukti sosial: x.com/osbornrdx/status/2127456399542349969.
 - MORALUE pitfall: shim provider GAMA dulu TIDAK membuang request dari `window.__q` setelah resolve → handler me-replay tx yang sama 5x (5× wrap 0.005 ETH terbuang). Sudah diperbaiki: `window.__res` sekarang `q.splice(i,1)`. Handle satu request per pass.
+
+## @airdropfind channel watch (20 Dec 2026)
+- Sumber: https://t.me/s/airdropfind (HTTP preview, tanpa login/Telethon — session Telethon lama expired).
+- Poller: `~/.hermes/profiles/ayon/scripts/airdropfind/poll.py` (no_agent, */20, state.json last_id) → output/pending/<id>.json.
+- Executor: cron `airdropfind-executor` (monitor `airdropfind/monitor_pending.sh`, agent hanya jalan kalau pending berubah, baca `airdropfind/EXECUTOR.md`).
+- **Inkubit whitelist** (inkubit.xyz): terdaftar — POST supabase whitelist HTTP 201, username `osbornrdx`, wallet `0x8CCE…282D` (comment_link null).
+- **Ink Shades whitelist** (inkshades.xyz/apply): terdaftar — POST /api/register ok:true entry **17994** (verified GET registered:true).
+- Skip: Yello Genesis (404 /wl), Hood Pixel Punks (whitelist closed).
+- Belum: MPC Unity (Vercel checkpoint 429), Flip Banana, Goblin Verse, Liber Season 1, Alphio Christmas — sisa antrian pending utk executor.
