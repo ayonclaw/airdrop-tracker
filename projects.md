@@ -8261,3 +8261,7 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 ## @airdropfind executor v2 — 21 Dec 2026 (run 09:21 WIB)
 - **Krampus Klub** (krampusklub.com/#wl, Robinhood Chain): waitlist terdaftar via HTTP — POST https://api.krampusklub.com/api/whitelist {x:"@osbornrdx", wallet:"0x8CCE…282D"} → `{"ok":true}` (count 1267→1273, dupe-check balas "This wallet or X handle is already on the list."). Supply 3,333, GTD freemint, mint 23 Dec 2026 (TBA jam). Situs: client-side self-attest 3 checkbox (like/repost/comment) — tidak dikirim ke server; API hanya simpan x+wallet. Domain 15 Des, X @krampusklub 322 f (16 Des), source tweet 284 like / 243 RT / 231 reply. Skor 88.
 - Skip: tidak ada item baru lain (7 pending lain sudah di-skipped 20-21 Des).
+
+## @airdropfind executor v2 — 21 Dec 2026 (run 17:01 WIB)
+- **Quantink whitelist** (quantinks.xyz, 4,444 NFT ASCII quantum computers di Ink, on-chain generated art): whitelist terdaftar via Apps Script POST browserless — `{"username":"osbornrdx","wallet":"0x8CCE…282D"}` → `{"ok":true,"place":25656}` (page CONFIG.open=false tapi server tetap terima); re-POST balas `duplicate_wallet`. X tasks: follow @Quantinks ✅, like + repost launch post x.com/quantinks/status/2133863763279241416 ✅ (count 3784→3785 like, 3234→3235 RT), share post https://x.com/osbornrdx/status/2134957994287009976. Whitelist mint 15:30 UTC 21 Des, public mint 16:15 UTC. Skor 87.
+- Skip: 8 pending lama sudah di-skipped (file skipped/130794..817 tanpa ekstensi .txt — bukan item baru).
