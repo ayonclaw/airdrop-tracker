@@ -8265,3 +8265,14 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 ## @airdropfind executor v2 — 21 Dec 2026 (run 17:01 WIB)
 - **Quantink whitelist** (quantinks.xyz, 4,444 NFT ASCII quantum computers di Ink, on-chain generated art): whitelist terdaftar via Apps Script POST browserless — `{"username":"osbornrdx","wallet":"0x8CCE…282D"}` → `{"ok":true,"place":25656}` (page CONFIG.open=false tapi server tetap terima); re-POST balas `duplicate_wallet`. X tasks: follow @Quantinks ✅, like + repost launch post x.com/quantinks/status/2133863763279241416 ✅ (count 3784→3785 like, 3234→3235 RT), share post https://x.com/osbornrdx/status/2134957994287009976. Whitelist mint 15:30 UTC 21 Des, public mint 16:15 UTC. Skor 87.
 - Skip: 8 pending lama sudah di-skipped (file skipped/130794..817 tanpa ekstensi .txt — bukan item baru).
+### LIBER Season 1 — Daily Event (LIBER Points) 🆕 <!-- aydrop:info -->
+- **Status:** ✅ FARMING DAILY — full HTTP automation, cron harian
+- **URL:** https://liber-land.vercel.app/?ref=FSDL0H (event app) · app: https://test.liberapp.io (LIBER testnet)
+- **Akun:** wallet airdrop_00 0x8CCE…282D · user id cmxxld2tha2fqq301vgrqsyn8 · referral code **P2PP6C** (max 20 invite × 1 pt)
+- **Event:** Season 1 live 17 Des 2026 – 31 Jan 2027 (45 hari), 40.345 peserta, reset harian 00:00 UTC
+- **Reward:** check-in 1pt/hari + streak bonus 2pt/7 hari · daily quest 1pt · quiz 1pt/topik + 3pt bonus all-12 · referral 1pt/invite
+- **API:** GraphQL https://api-test.liberapp.io/graphql — auth SIWE (query SiweChallenge → sign EIP-191 lokal → mutation LoginSiwe → Bearer JWT 7 hari). Ops: EventStatus/MyCheckIn/CheckIn/MyQuests/ClaimQuest/MyPoints/MyQuiz/SubmitQuizAnswer
+- **Status 21 Des (day 5):** poin 8, rank 39.538 — check-in ✅ streak 1, quest sosial auto-klaim 7/13 (website/x/telegram/youtube/binanceSquare/cmc/tiktok)
+- **Belum bisa (butuh aksi di app testnet):** deposit, mint, habitat, position, coreCrew, megaCrew (Turnkey embedded wallet — import wallet ribet, nilai 1pt)
+- **Cron:** LIBER Daily Check-in (09:22 WIB, no_agent, senyap kecuali ada perubahan) → scripts/liber/{liber_client.py,daily.sh}
+- **Source:** @airdropfind msg 130805
