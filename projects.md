@@ -8283,3 +8283,10 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **X proof:** follow @usemanevia ✅ (v1.1 friendships/create 200) · repost ✅ (RT id 2135290556523876728) · quote https://x.com/osbornrdx/status/2135292470057730355 · reply https://x.com/osbornrdx/status/2135292840427323713 · like ✅. Task "notif" hanya self-attest (toggle bell tidak benar-benar dinyalakan; server tak memverifikasi).
 - **Catatan risiko:** $MANV pre-TGE (MNV-20 liquid NFT launchpad, Robinhood Chain) — belum ada contract address/TGE date; domain manevia.xyz didaftarkan 20 Des 2026 (2 hari, Spaceship), akun X dibuat 16 Des 2026 (2.416 followers, tweet 906 like/1.629 RT). Tidak ada dana/signature yang dikeluarkan — hanya X handle + alamat EVM publik.
 - **Skip:** EtherBubu x StrateFai Whitelist Quest (msg 130856) — quest ENDED (endsAt 2026-11-28T16:30Z); Next Bay Content Contest (msg 130857) — kontes random-winner 210 via SurreyMonkey form + Unifi wallet (hard reject).
+
+### Combo Trade — Waitlist (msg 130865) — ✅ DONE <!-- aydrop:done -->
+- **Date:** 2026-12-22 | **URL:** https://combo.trade/waitlist | **Reward:** waitlist spot (points: wallet +500, X/TG/Discord +200 each) | **Source:** @airdropfind drop 130865 | **X:** [@ComboTradeX](https://x.com/ComboTradeX)
+- **Type:** Type 3 SIWE waitlist (Polygon chain id 137, no tx). API: `POST /api/auth/nonce {address}` → sign EIP-191 → `POST /api/auth/verify {address,message,signature}` → JWT; `POST /api/waitlist/tasks {wallet,task,link}` (task ∈ follow_x|telegram|discord); `POST /api/waitlist/join {wallet,agree:true}`; state `GET /api/waitlist/<wallet>`.
+- **✅ Result:** joined=true, place **1411/1720**, points **800**, code `PSZ6G`, wallet `0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D` (verified_wallet true).
+- **⚠️ Tasks submitted (status pending manual review):** follow_x link `https://x.com/osbornrdx` (X follow @ComboTradeX done: Ikuti→Mengikuti), telegram `https://t.me/mxsyxfxx`, discord `https://discord.com/users/320268336858529792`.
+- **Targets:** X @combotradex, TG t.me/realcombotrade, Discord discord.gg/f4nru23U5F (page link; drop text gave different invite).
