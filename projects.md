@@ -8290,3 +8290,13 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **✅ Result:** joined=true, place **1411/1720**, points **800**, code `PSZ6G`, wallet `0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D` (verified_wallet true).
 - **⚠️ Tasks submitted (status pending manual review):** follow_x link `https://x.com/osbornrdx` (X follow @ComboTradeX done: Ikuti→Mengikuti), telegram `https://t.me/mxsyxfxx`, discord `https://discord.com/users/320268336858529792`.
 - **Targets:** X @combotradex, TG t.me/realcombotrade, Discord discord.gg/f4nru23U5F (page link; drop text gave different invite).
+
+
+## 130873 — Solarious x CoinMarketCap Rewards Hub (Dec 23 2026)
+- URL: https://solarious.us/rewards_hub_cmc
+- Type: BROWSERLESS-FIRST (email + EVM, no password, no wallet connect)
+- Endpoint: POST https://api.solarious.us/api/rewards-hub {"email","wallet_address"}
+- Submitted: airdropkarbiters@gmail.com + 0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D → {"message":"Success"} → recheck "Already subscribed"
+- Reward: $SOLAR points (L1 Proof-of-Energy), no token claim yet
+- X: @solarious_us (23.738 followers); task links self-report (x.com intent)
+- Status: ✅ REGISTERED
