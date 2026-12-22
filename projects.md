@@ -8277,3 +8277,9 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **Belum bisa (butuh aksi di app testnet):** deposit, mint, habitat, position, coreCrew, megaCrew (Turnkey embedded wallet — import wallet ribet, nilai 1pt)
 - **Cron:** LIBER Daily Check-in (09:22 WIB, no_agent, senyap kecuali ada perubahan) → scripts/liber/{liber_client.py,daily.sh}
 - **Source:** @airdropfind msg 130805
+
+## @airdropfind executor v2 — 22 Dec 2026 (run 15:03 WIB)
+- **Manevia** (manevia.xyz, early access pass #2214) — skor 83. Flow full HTTP self-attest tanpa signature: `POST /api/session {handle:"osbornrdx"}` (followers 734 → bonus 0) → per-task `POST /api/tasks/{id}/open` + `verify` (follow/repost/qrt/reply/notif semua opened+verified) → `POST /api/wallet {address:"0x8CCE…282D"}` → **passNo 2214**, earned **1,820 $MANV** (cap 4,727 ≈ "$100" indicative; rate $11/520 unit), shareUrl https://manevia.xyz/p/2214 (halaman: "@osbornrdx secured 1,820 $MANV"). Wallet 0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D, no signature. Pass count global 2,103 → 2,217.
+- **X proof:** follow @usemanevia ✅ (v1.1 friendships/create 200) · repost ✅ (RT id 2135290556523876728) · quote https://x.com/osbornrdx/status/2135292470057730355 · reply https://x.com/osbornrdx/status/2135292840427323713 · like ✅. Task "notif" hanya self-attest (toggle bell tidak benar-benar dinyalakan; server tak memverifikasi).
+- **Catatan risiko:** $MANV pre-TGE (MNV-20 liquid NFT launchpad, Robinhood Chain) — belum ada contract address/TGE date; domain manevia.xyz didaftarkan 20 Des 2026 (2 hari, Spaceship), akun X dibuat 16 Des 2026 (2.416 followers, tweet 906 like/1.629 RT). Tidak ada dana/signature yang dikeluarkan — hanya X handle + alamat EVM publik.
+- **Skip:** EtherBubu x StrateFai Whitelist Quest (msg 130856) — quest ENDED (endsAt 2026-11-28T16:30Z); Next Bay Content Contest (msg 130857) — kontes random-winner 210 via SurreyMonkey form + Unifi wallet (hard reject).
