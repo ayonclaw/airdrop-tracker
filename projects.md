@@ -8301,3 +8301,10 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - X: @solarious_us (23.738 followers); task links self-report (x.com intent)
 - Status: ✅ REGISTERED
 - Duplikat 130884 (23 Des): alias airdropkarbiters+solarious@gmail.com + wallet sama → HTTP 201 Success
+
+### Tycoons Go — TaskOn quest 850650167 + email whitelist (drop 130899) — ⚠️ PARTIAL <!-- aydrop:pending -->
+- **Date:** 2026-12-23 | **URL:** https://taskon.xyz/quest/850650167 | **Reward:** 500 USDT pool / 40 winner acak × 12.5 USDT (BSC, deposited) + 30 TaskOn XP | **Source:** @airdropfind drop 130899
+- **Whitelist email SUDAH masuk** ✅ — welcome.tycoonsgo.com form → Google Apps Script (`AKfycbyT3Bv2JEJtD1qXon1pVWvDNLwOJWf4BTZgRb7xVnpphfRZNstGnddy4afr1qGGdAeFWA`) → `{"ok":true}` untuk airdropkarbiters@gmail.com
+- **TaskOn account:** user id 455817, X @osbornrdx (374505265), wallet 0x8ccE…282D bound, TG @mxsyxfxx bound. JWT disimpan `~/.hermes/profiles/ayon/secrets/taskon_jwt.txt` (600), profil Chrome `/tmp/taskon-profile`
+- **BLOCKED:** `checkUserCampaignEligibility` → `{"is_pass":false}` elig 31036 `TaskonPohScore` (BasicFilteringBot); elig 31035 XAccountVerification PASS. Quest tidak bisa di-submit sebelum PoH Score TaskOn lolos. 5 task (follow, retweet, join TG tycoonsgo, kirim 1 pesan TG, whitelist email) semuanya `current_done:false`.
+- **Script:** `~/.hermes/profiles/ayon/scripts/taskon/{tycoons_login3.py,tycoons_quest.py}`
