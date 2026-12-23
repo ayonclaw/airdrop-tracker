@@ -8300,3 +8300,4 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - Reward: $SOLAR points (L1 Proof-of-Energy), no token claim yet
 - X: @solarious_us (23.738 followers); task links self-report (x.com intent)
 - Status: ✅ REGISTERED
+- Duplikat 130884 (23 Des): alias airdropkarbiters+solarious@gmail.com + wallet sama → HTTP 201 Success
