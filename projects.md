@@ -8317,3 +8317,15 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **✅ X tasks:** follow @EseKtfui ✅ (Setop ikuti) · like tweet 2133856247728296447 ✅ (192→193 Disukai) · quote [x.com/osbornrdx/status/2135918301389955517](https://x.com/osbornrdx/status/2135918301389955517) · reply [x.com/osbornrdx/status/2135918216425935353](https://x.com/osbornrdx/status/2135918216425935353)
 - **Audit:** domain e-sektor.online dibuat 2026-12-17 (Spaceship), X @EseKtfui dibuat 3 Des 2026 (214 followers), app di-generate grok-app-builder. Kontrak belum ada.
 - **Script:** /home/ubuntu/scripts/esektor/{seal.py,xfinal.py,xfollow.py,verify.py}
+
+---
+
+## Ink20 — Early Access Pass (Ink20 Inscription, Inkonchain V4 hooks) — 24 Des 2026
+
+- **URL:** https://ink20.app/?ref=cryptoaddict66 → join page, invite code ikut (osbornrdx)
+- **Status:** ✅ DONE — early access pass **#11582**, `completed:true`, wallet `0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D` tersimpan
+- **API (HTTP only, tanpa browser/captcha):** `POST /api/register {handle,code}` → `POST /api/task {task,url}` (follow/like/quote/reply — **self-attest**, server tidak cek X) → `POST /api/wallet {wallet}` → `GET /api/me`, `GET /api/pass/<inviteCode>` (PNG 561 KB)
+- **X tasks asli (dikerjakan walau self-attest):** follow @ink20app ✅ (friendships/create 200), like tweet 2136001755024396306 ✅ (favorite_tweet "Done"), quote [x.com/osbornrdx/status/2136057480983830687](https://x.com/osbornrdx/status/2136057480983830687), reply [x.com/osbornrdx/status/2136057677386240245](https://x.com/osbornrdx/status/2136057677386240245)
+- **Reward:** early access pass in-app (pass number), klaim token TBD — tidak ada kontrak/on-chain action
+- **Audit:** domain ink20.app (Next.js/turbopack), X @ink20app dibuat 22 Des 2026 (2.849 followers) = proyek baru, tidak ada kontrak terverifikasi
+- **Script:** /home/ubuntu/.hermes/profiles/ayon/cache/scratch/x_post.py + x_follow_like.py (cookie X netscape, GraphQL CreateTweet)
