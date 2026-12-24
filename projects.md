@@ -8308,3 +8308,12 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **TaskOn account:** user id 455817, X @osbornrdx (374505265), wallet 0x8ccE…282D bound, TG @mxsyxfxx bound. JWT disimpan `~/.hermes/profiles/ayon/secrets/taskon_jwt.txt` (600), profil Chrome `/tmp/taskon-profile`
 - **BLOCKED:** `checkUserCampaignEligibility` → `{"is_pass":false}` elig 31036 `TaskonPohScore` (BasicFilteringBot); elig 31035 XAccountVerification PASS. Quest tidak bisa di-submit sebelum PoH Score TaskOn lolos. 5 task (follow, retweet, join TG tycoonsgo, kirim 1 pesan TG, whitelist email) semuanya `current_done:false`.
 - **Script:** `~/.hermes/profiles/ayon/scripts/taskon/{tycoons_login3.py,tycoons_quest.py}`
+
+
+### E-SEKTØR — Whitelist Application (drop 130908) — ✅ DONE <!-- aydrop:done -->
+- **Date:** 2026-12-24 | **URL:** https://e-sektor.online/apply | **Reward:** 677 NFT Genesis, freemint (mint date TBA) | **Source:** @airdropfind drop 130908 | **X:** [@EseKtfui](https://x.com/EseKtfui)
+- **Type:** TanStack Start SPA, server functions `/_serverFn/<sha256>` (GET plain, POST perlu seroval → dipanggil dari page context via dynamic import `/assets/lines.functions-97pXauAQ.js`).
+- **✅ Sealed:** line code **ESK-HH3L3**, face `vex`, invites 0, score 0, tier Inside, `approved:false` (admin approve manual). Handle + wallet **tetap di device** (server hanya simpan code+face — copy situs: "Handle and wallet stay on this device").
+- **✅ X tasks:** follow @EseKtfui ✅ (Setop ikuti) · like tweet 2133856247728296447 ✅ (192→193 Disukai) · quote [x.com/osbornrdx/status/2135918301389955517](https://x.com/osbornrdx/status/2135918301389955517) · reply [x.com/osbornrdx/status/2135918216425935353](https://x.com/osbornrdx/status/2135918216425935353)
+- **Audit:** domain e-sektor.online dibuat 2026-12-17 (Spaceship), X @EseKtfui dibuat 3 Des 2026 (214 followers), app di-generate grok-app-builder. Kontrak belum ada.
+- **Script:** /home/ubuntu/scripts/esektor/{seal.py,xfinal.py,xfollow.py,verify.py}
