@@ -2,6 +2,16 @@
 
 > Sistem airdrop Ayon (Rey). Semua project, bukti, wallet, dan status.
 
+## OFTFun — Points & Token Season 1 (Anubis L1) — ✅ DONE (social 145 pts) <!-- aydrop:done -->
+- **Date:** 2026-12-25 | **URL:** https://oft.fun/r/639qucjg | **Reward:** Points & Token ($OFT) — Season 1 ends 2027-01-29T00:00Z
+- **Wallet:** 0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D | **X:** @osbornrdx (connected via X OAuth PKCE, `xToken`)
+- **Hasil (live read 14:55 UTC):** `GET https://api.oft.fun/v1/points/0x8CCE…282D` → `total: 145`, `bySource.social: 145`, `players: 84324`, `social.x.handle: osbornrdx connected:true`, `follows:true`, `questsDoneThisWeek:2`, `checkin: {streak:0, checkedToday:false, boostPct:5}`
+- **Points earned:** X connect **+100** → Follow @OFTFUN **+25** → Like+RT @oftfun post **+10** → Like+RT @oftcat post **+10** (semua `{"credited":true}`)
+- **X target posts:** https://x.com/oftfun/status/2134286647550521452 · https://x.com/oftcat/status/2136270138727121234 (like + retweet, verified via X web UI)
+- **Referral code sendiri:** `EKJQU25C` (https://oft.fun/r/EKJQU25C) via `POST /v1/referrals/codes` → 201 | `GET /v1/referrals/codes/EKJQU25C` → `{"code":"ekjqu25c","wallet":"0x8cce…282d"}`
+- **REST API (browserless kecuali OAuth X):** `GET /v1/points/nonce` → sign message → `POST /v1/points/session` → JWT; `POST /v1/points/x/connect {xToken}` (+100); `POST /v1/points/x/claim {action,postId?}` (follow 0x25, like/retweet 0x5). X OAuth start: `GET https://api.oft.fun/v1/auth/x/start` (PKCE S256, redirect `https://api.oft.fun/v1/auth/x/callback`) → `https://x.com/i/oauth2/authorize` → click "Izinkan aplikasi" → cookie `oft_x_oauth` → xToken. Script di `/home/ubuntu/scripts/oftfun/`.
+- **Yang tersisa (blocked):** daily check-in = 1 tx/hari di Anubis L1 (`OftfunCheckIn` 0xc189d0e8eE0e1518364AaF30779800183b44199D, fn `checkIn`) butuh gas native DAI; **semua 11 wallet airdrop + wallet agentic = 0 balance** di Anubis (chain 6714, rpc.anubispace.org) dan tidak ada faucet mainnet → BLOCKED. Check-in cuma boost +5%..+20% untuk base points swap/hold/LP hari itu (base = butuh modal) → NO PAID. Sumber lain: bridge/swap/launch/hold/LP/invite = butuh modal → tidak diambil.
+
 ### Pear Rewards — Daily Streak + Pear Post (cron) — ✅ DONE <!-- aydrop:done -->
 - **Date:** 2026-11-15 | **URL:** https://rewards.pear.trade/dashboard | **Reward:** Pear points (pearls) | **Platform:** PearTrade Rewards (BUKAN XREIGN)
 - **Daily streak:** 8d -> **9d**, claim **+123 pts** (points 17,844 -> 17,967; rank #15579 saat claim, dashboard readback #15447)
@@ -8350,3 +8360,13 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 
 ## Arkada Quest — X1 EcoChain Last Epoch (drop 130927) — SKIP (skor 74)
 - https://app.arkada.gg/en/campaign/x1ecochain-last-epoch — 300 Arkada pyramid points (no token), tasks = X link + follow @X1_EcoChain + quote announcement + claim, ends ~16h from 03:01 WIB. Below threshold (points-only reward, Arkada sign-in needed).
+
+## Grey Circ — Airdrop Whitelist (Ink) — ✅ WHITELIST COMPLETE <!-- aydrop:done -->
+- **Date:** 2026-12-25 | **URL:** https://greycirc.com/airdrop?ref=69961778 (access page https://greycirc.com/access) | **Reward:** 1,500 Circ Tickets freemint on Ink + SBT + $CIRC; allocation for wallet = **120 $CIRC** | **Source:** https://x.com/GreyCircc/status/2136066933942374877
+- **Wallet:** 0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D | **X:** @osbornrdx (handle tersimpan di profil) | **Status akun:** eligible true, points **625**, rank **91**, referredBy 0x69961778ccfc8fb557c4a8a97374f0cc2f5956a4
+- **Access state (proof):** `GET` serverFn `8710c6a6…` → `{"xHandle":"osbornrdx","done":["comment","follow","like","quote","telegram"],"complete":true}` → halaman /access menampilkan "You are on the list."
+- **Tasks 5/5:** follow, like, comment, quote, telegram. Proof tweets: comment https://x.com/osbornrdx/status/2136452481517576614 · quote https://x.com/osbornrdx/status/2136453012013076739
+- **API (TanStack Start server functions, HTTP POST, tanpa browser):** save_x `f23616cd…`, campaign save `4e57e2aa…`, **access page save `658e6bf3…`** ({address,taskId,proof} → {"ok":true,"already":false}), access state `8710c6a6…` (GET), dashboard `bab15df7…` (GET), check_alloc `di` → eligibility {eligible:true, allocation:"120 $CIRC"}. GOTCHA: menyimpan task lewat fungsi campaign (`4e57e2aa`) mengosongkan xHandle dan TIDAK dihitung di `done`; harus lewat fungsi access page (`658e6bf3`) lalu set ulang `save_x`.
+- **Reward mechanics:** 1,500 supply free mint on Ink; SBT cap 30,000 (sbt null belum ada); aksi on-chain (mint/SBT) belum dibuka.
+- **Audit:** site greycirc.com live (TanStack Start), X @GreyCircc aktif; no contract yet (no mint). Free, gas-only.
+- **Script:** /home/ubuntu/scripts/greycirc/{gcapi.py,state_now.py}
