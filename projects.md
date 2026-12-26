@@ -8411,9 +8411,9 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **Screenshot proof:** `/home/ubuntu/airdrop/proof/130968_flipbanana.png`
 - **Audit:** site live (TanStack Start + Supabase `c--c51e9732-2862-4738-a7c3-85cf10ad443d-prod.lovable.cloud`, tabel `applications`), RLS ketat; X @FlipBananaRH aktif; mint 30 Des on OpenSea. Gratis, gas-only.
 
-## Masih PENDING dari run ini (belum ditandai done)
-- **130965 ANKOU** — ⛔ CLOSED: free mint FCFS (3333 supply) SOLD OUT 3333/3333 sebelum tick pertama; wallet `0x8CCE…282D` minterMinted=0, primaryBal=0. Cron `ankou-mint` 5e4381bc5ea5 DIHAPUS 27 Des 2026 00:45 WIB, script diarsipkan ke `profiles/ayon/scripts/_deleted/ankou-20261227/`. (Script exit 1 + spam 35 run karena cabang SOLD OUT tidak return 0.)
-- **130960 BLOCKBOND** — retry captcha, cron `blockbond-join-retry` cc17032d83b0 (`*/15`) masih jalan; state `join: {ok:false, error:"captcha"}`.
+## Status akhir airdropfind 27 Des 2026 (semua item selesai ditangani)
+- **130965 ANKOU** — ⛔ CLOSED: free mint FCFS (3333 supply) SOLD OUT 3333/3333 sebelum tick pertama; wallet `0x8CCE…282D` minterMinted=0, primaryBal=0 (diverifikasi ulang 27 Des: `totalSupply()` = `0x0d05` = 3333, `balanceOf` = 0). Cron `ankou-mint` 5e4381bc5ea5 DIHAPUS 27 Des 2026 00:45 WIB, script diarsipkan ke `profiles/ayon/scripts/_deleted/ankou-20261227/`. Ditutup final di `airdropfind/output/skipped/130965.txt`.
+- **130960 BLOCKBOND** — ⛔ SKIP (skor 78 < 80): whitelist `https://blockbond.art/whitelist` (free, 1/wallet, 10.000 NFT, whitelist mint OpenSea 1 Jan 2027 16:00–18:00 UTC) tapi JOIN di-gate Cloudflare Turnstile `0x4AAAAAAG_xZsWdi7t3cyG2`. Bukti 27 Des 2026: LOOK worker `plate.blockbondart.workers.dev` balas `facts.human="0"` walau dikasih token sidecar :8877 route-mode 773 char; sidecar `real_page` timeout; Chromium headful Xvfb → Turnstile error 600010; Capsolver saldo 0.0002; semua key 2captcha kosong / IP-blocked. X tasks (follow @BlockBondETH, like, repost, reply) SELESAI: https://x.com/osbornrdx/status/2136665777201922268 . Cron `blockbond-join-retry` cc17032d83b0 di-PAUSE 27 Des 2026. Drop duplikat 130973 dan Folester 130975 (NO PAID, fee 0.95 USDC Solana) → `airdropfind/output/skipped/`.
 
 ## XREIGN — ⛔ QUIT (26 Des 2026) <!-- aydrop:closed -->
 - **Decision:** Rey: "saatnya quit dari xreign" (26 Des 2026)
