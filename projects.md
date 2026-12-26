@@ -3058,7 +3058,7 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 | BR0KE | RECEIPT_01ZLC78 | ✅ |
 | Arcatz | 4,444 supply | ✅ |
 | AirDrop Finder | 350 USDC pool | ✅ |
-| XREIGN | 17,435 $REIGN · T6 · 120/120 XP | ⏳ Daily |
+| XREIGN | 17,435 $REIGN · T6 · 120/120 XP | ⛔ QUIT — TGE delay terus, komunitas: scam (26 Des 2026) |
 | Myne Alpha | 185 pts Quest | ✅ |
 | Noxable | Spot #3610 | ✅ |
 | Pixuin | Colony #3907 | ✅ |
@@ -8414,3 +8414,9 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 ## Masih PENDING dari run ini (belum ditandai done)
 - **130965 ANKOU** — mint free FCFS 00:00 WIB 27 Des → cron `ankou-mint` 5e4381bc5ea5 (`*/1 0 27 12 *`) belum jalan.
 - **130960 BLOCKBOND** — retry captcha, cron `blockbond-join-retry` cc17032d83b0 (`*/15`) masih jalan; state `join: {ok:false, error:"captcha"}`.
+
+## XREIGN — ⛔ QUIT (26 Des 2026) <!-- aydrop:closed -->
+- **Decision:** Rey: "saatnya quit dari xreign" (26 Des 2026)
+- **Why:** TGE dijanjikan 1 Sep 2026 → digeser ke Q4 2026 → sampai akhir 2026 belum ada. Passport NFT (~$2.50) + koleksi 5.000 NFT ($3.50) sudah dijual, tapi floor NFT tinggal ~1 USDG. Sumber: [@Coco_Airdrop](https://x.com/Coco_Airdrop/status/2136703271637058044) ("Stay away from this project"), komentar @Airdropinsider_/@DropEmperor menuduh scam.
+- **Aksi:** 2 cron dihapus — `XREIGN Crown Season Daily` (b029adb824a7) + `XREIGN Reign Wheel Spin` (edc115e1bdeb); script diarsipkan ke `profiles/ayon/scripts/_deleted/xreign-20261226/`, `_deleted/xreign_wheel_wrapper.sh`, `/home/ubuntu/scripts/_deleted/xreign-daily/`; profil temp `/tmp/xreign_playwright` dihapus.
+- **Saldo terakhir:** 17,435 $REIGN · T6 · 120/120 XP (tidak ada jalur withdraw/cliff — ditinggalkan)
