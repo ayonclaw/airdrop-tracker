@@ -8378,3 +8378,14 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **Aksi (HTTP):** `POST /api/mission {v,k}` untuk quiz/visit/xshare/board/follow · `POST /api/vote {v,kind:"battle",choice:"a"}` (+20) · `POST /api/premint {site:"",v,lang:"en",wallet,x}` (+50, balas `{"ok":true,"dup":false,"post":false,"pts":50}`)
 - **X:** follow @ciborro ✅ (tombol profil jadi "Setop ikuti @ciborro"), like ✅ + repost ✅ https://x.com/ciborro/status/2136661927111631236 (aria-label "30 Menyukai. Disukai" / "14 posting ulang. Diposting ulang") — script `~/.hermes/profiles/ayon/scripts/airdropfind/livingonchain_x.py`
 - **Catatan:** email reminder list (`/api/waitlist`) belum diisi — draw free spots diambil dari premint list; /api/waitlist/count = 16933.
+
+
+## RAVENET AI — Daily Check-in + Free Tasks (drop 130962) — ⚙️ DAILY-LANE
+- **Date:** 2026-12-26 | **URL:** https://ravenetai.app/?ref=A28A78D4 | **Reward:** PTS (off-chain points, no token listed) — daily check-in 200 PTS (drops to 100 PTS), referral 500 PTS, join bonus 2.000 PTS for first 3.000 wallets (FCFS)
+- **Wallet:** 0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D | **X:** @osbornrdx | **Referral code:** A28A78D4
+- **Stack/API:** TanStack Start server fns `POST /_serverFn/<sha256>` → Supabase `axvpgjmhiquwllcztquh.supabase.co`. Auth: challenge `5d59fef7…` → personal_sign → verify `d90b578a…`. Rewards state GET `3000666b…`; start `79504bb5…`; verify `be88ac97…`; telegram verify `0fdc1d80…`; X handle submit `bf2a92af…`; proof `a6db3214…`; onchain `78d16497…`; claim `8b9c6527…`
+- **Bug found:** the challenge message JSON double-escapes newlines (decoded string holds literal `\n`). Signing the literal form → `SIGNATURE_INVALID` in 0.1s; signing the real-newline form passes verification.
+- **Status (26 Des):** signature accepted, then server hangs — DB unresponsive: verify + rewards state + Supabase `/auth/v1/settings` + `/rest/v1/` all time out (HTTP 000 after 90s), 4+ attempts over ~20 min. Domain registered 2026-12-23.
+- **Automation:** `~/.hermes/profiles/ayon/scripts/airdropfind/ravenet_daily.py` (+ lib `ravenet.py`, wrapper `~/.hermes/profiles/ayon/scripts/ravenet_daily.sh`); cron **b51e540b98e5** `*/30 * * * *` no_agent deliver `telegram:-1004385996895:170`, silent unless a task completes or PTS balance changes (reset 00:00 UTC = 07:00 WIB).
+- **Skor:** 78 (below 80; daily override applies — free + API SIWE)
+- **Source:** @airdropfind msg 130962
