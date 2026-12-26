@@ -8412,7 +8412,7 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **Audit:** site live (TanStack Start + Supabase `c--c51e9732-2862-4738-a7c3-85cf10ad443d-prod.lovable.cloud`, tabel `applications`), RLS ketat; X @FlipBananaRH aktif; mint 30 Des on OpenSea. Gratis, gas-only.
 
 ## Masih PENDING dari run ini (belum ditandai done)
-- **130965 ANKOU** — mint free FCFS 00:00 WIB 27 Des → cron `ankou-mint` 5e4381bc5ea5 (`*/1 0 27 12 *`) belum jalan.
+- **130965 ANKOU** — ⛔ CLOSED: free mint FCFS (3333 supply) SOLD OUT 3333/3333 sebelum tick pertama; wallet `0x8CCE…282D` minterMinted=0, primaryBal=0. Cron `ankou-mint` 5e4381bc5ea5 DIHAPUS 27 Des 2026 00:45 WIB, script diarsipkan ke `profiles/ayon/scripts/_deleted/ankou-20261227/`. (Script exit 1 + spam 35 run karena cabang SOLD OUT tidak return 0.)
 - **130960 BLOCKBOND** — retry captcha, cron `blockbond-join-retry` cc17032d83b0 (`*/15`) masih jalan; state `join: {ok:false, error:"captcha"}`.
 
 ## XREIGN — ⛔ QUIT (26 Des 2026) <!-- aydrop:closed -->
