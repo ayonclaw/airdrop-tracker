@@ -8389,3 +8389,28 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **Automation:** `~/.hermes/profiles/ayon/scripts/airdropfind/ravenet_daily.py` (+ lib `ravenet.py`, wrapper `~/.hermes/profiles/ayon/scripts/ravenet_daily.sh`); cron **b51e540b98e5** `*/30 * * * *` no_agent deliver `telegram:-1004385996895:170`, silent unless a task completes or PTS balance changes (reset 00:00 UTC = 07:00 WIB).
 - **Skor:** 78 (below 80; daily override applies — free + API SIWE)
 - **Source:** @airdropfind msg 130962
+
+## @airdropfind executor v2 — 26 Dec 2026 (run 16:20 WIB)
+
+## Inkstone Reserve — GTD Application (drop 130967) — ✅ DONE <!-- aydrop:done -->
+- **Date:** 2026-12-26 | **URL:** https://inkstonereserve.xyz/apply | **Reward:** GTD spot untuk free mint Inkstone Reserve (999 NFT di @inkonchain, 4 Inks, shared ETH vault, 400 GTD spots handpicked) | **Skor:** 90
+- **Wallet:** 0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D | **X:** @osbornrdx (handle sama = application sama)
+- **X tasks:** follow @InkstoneRSV ✅ (friendships/show following=true) · like tweet 2136683438778302910 ✅ · repost ✅ (aria-label "190 posting ulang. Diposting ulang") · comment ✅ https://x.com/osbornrdx/status/2136757653741396241 ("GHA9ULKY Inkstone Reserve GTD application"); ada juga post lebih awal https://x.com/osbornrdx/status/2136757187154452589 ("P3HCEHXC ...")
+- **Application (HTTP, cookie session):** `/api/gtd/start` (kode) → `/api/gtd/verify` → `/api/gtd/post {code, postUrl}` → `/api/gtd/unverified {}` → `{"ok":true,"shareToken":"e8eafc2eb64cb5288466688727135beb68ee137ed32818a5cde1f9220c6e0d26","verification":"unverified"}`; `/api/gtd/me` → `{"applied":true,"handle":"osbornrdx","verification":"unverified","status":"under_review","shareToken":"e8eafc…0d26","securedToken":null}`
+- **Catatan:** server gagal lookup tweet yang diposting (503 "post could not be read") → jalur manual `/api/gtd/unverified` dipakai; status sekarang **under_review** (verifikasi manual oleh tim)
+- **Proof card:** https://inkstonereserve.xyz/card/e8eafc2eb64cb5288466688727135beb68ee137ed32818a5cde1f9220c6e0d26 — "@osbornrdx applied for Inkstone Reserve GTD" · screenshot `/home/ubuntu/airdrop/proof/130967_inkstone.png`
+- **Audit:** site live (Next.js, `<title>Apply for GTD · Inkstone Reserve`), X @InkstoneRSV 202 followers, announcement 148 likes / 127 reposts / 39 replies; belum ada kontrak mint (pre-mint). Gratis, gas-only.
+
+## Flip Banana — GTD Application (drop 130968) — ✅ DONE <!-- aydrop:done -->
+- **Date:** 2026-12-26 | **URL:** https://flipbanana.app/apply?type=personal | **Reward:** GTD whitelist FLIP BANANA (3,333 NFT, mint 30 Des 2026 di OpenSea) | **Skor:** 82
+- **Wallet:** 0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D | **X:** @osbornrdx
+- **X tasks:** follow @FlipBananaRH ✅ (v1.1 friendships/create 200) · repost tweet 2136458839364956182 ✅ (UI CDP karena GraphQL CreateRetweet kena limit 344)
+- **Submission:** login X lewat OAuth (Supabase auth, RLS insert anonim = 401 `42501`) → form /apply?type=personal: wallet + joke → SUBMIT APPLICATION → `POST /_serverFn/e288c3cee4b8b6eb9bdc3ad8444aad0ee9593a8fc9eb5a2e23a62ad9f1152d45` HTTP 200 `ok:true` (application) → redirect ke /status
+- **Status:** PENDING "Still ripening" — https://flipbanana.app/status menampilkan X @osbornrdx, wallet 0x8cce57930bc7dfcb133f5d34889d362cb1bc282d, joke, submitted 2026-12-26
+- **Joke:** "Q: Why did FLIP BANANA get banned from the comedy club?\nA: Every punchline got a standing ovation — and nobody could stand back up after."
+- **Screenshot proof:** `/home/ubuntu/airdrop/proof/130968_flipbanana.png`
+- **Audit:** site live (TanStack Start + Supabase `c--c51e9732-2862-4738-a7c3-85cf10ad443d-prod.lovable.cloud`, tabel `applications`), RLS ketat; X @FlipBananaRH aktif; mint 30 Des on OpenSea. Gratis, gas-only.
+
+## Masih PENDING dari run ini (belum ditandai done)
+- **130965 ANKOU** — mint free FCFS 00:00 WIB 27 Des → cron `ankou-mint` 5e4381bc5ea5 (`*/1 0 27 12 *`) belum jalan.
+- **130960 BLOCKBOND** — retry captcha, cron `blockbond-join-retry` cc17032d83b0 (`*/15`) masih jalan; state `join: {ok:false, error:"captcha"}`.
