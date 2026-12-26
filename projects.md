@@ -8420,3 +8420,15 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **Why:** TGE dijanjikan 1 Sep 2026 → digeser ke Q4 2026 → sampai akhir 2026 belum ada. Passport NFT (~$2.50) + koleksi 5.000 NFT ($3.50) sudah dijual, tapi floor NFT tinggal ~1 USDG. Sumber: [@Coco_Airdrop](https://x.com/Coco_Airdrop/status/2136703271637058044) ("Stay away from this project"), komentar @Airdropinsider_/@DropEmperor menuduh scam.
 - **Aksi:** 2 cron dihapus — `XREIGN Crown Season Daily` (b029adb824a7) + `XREIGN Reign Wheel Spin` (edc115e1bdeb); script diarsipkan ke `profiles/ayon/scripts/_deleted/xreign-20261226/`, `_deleted/xreign_wheel_wrapper.sh`, `/home/ubuntu/scripts/_deleted/xreign-daily/`; profil temp `/tmp/xreign_playwright` dihapus.
 - **Saldo terakhir:** 17,435 $REIGN · T6 · 120/120 XP (tidak ada jalur withdraw/cliff — ditinggalkan)
+
+
+## Bullshot GEMS — Weekly Miner Check-in + Daily Sign-in (drop 130971) — ⚙️ DAILY-LANE
+- **Date:** 2026-12-27 | **URL:** https://gem.bullshot.io (referral link `gem.bullshot.io/r/0xe7b9c62b` → HTTP 404; app root live, `<title>Bullgem</title>`) | **Reward:** GEMS + XP untuk airdrop eligibility
+- **Duplikat project:** sudah ada di #481 Bullshot GEMS (drop 128891, DONE 27 Okt 2026) — drop ini adalah quest recurring.
+- **API (browserless, SIWE)**: base `https://gemapi.bullshot.io/api` — `POST /auth/nonce {walletAddress}` → message `Sign in to Bull GEM on Base: <nonce>` → personal_sign → `POST /auth/login {walletAddress, signature, message}` → token (`rg_jwt_token`). Board `GET /quests` (publik), `POST /quests/start {questId}`, `POST /quests/claim {questId, tweetUrl:""}`.
+- **Wallet:** 0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D (user id 11378, username `Miner_8cce57`, twitterHandle `osbornrdx`, level 4)
+- **Hasil 27 Des 2026:** `weekly_miner_checkin` ✅ +450 GEMS/+225 XP · `daily_miner_signin` ✅ +75 GEMS/+45 XP → GEMS **2.430 → 2.955**, XP 1.245, level 4 (HTTP 200 `POST /quests/claim`, pesan "Quest completed! Received +450 GEMS and +225 XP!" dan "+75 GEMS and +45 XP!").
+- **Automation:** `~/.hermes/profiles/ayon/scripts/bullshot/bullshot_quests.py` + wrapper `bullshot_daily.sh`; cron **7f842cae1201** "Bullshot Daily Check-in" `30 9,21 * * *` Asia/Jakarta, no_agent, deliver `telegram:-1004385996895:170`, senyap kecuali GEMS naik.
+- **Sisa (tidak diambil):** quest X `tw_daily_engage`, `tw_weekly_post`, `tw_weekly_qrt` (butuh tweet terverifikasi); semua one-time task sudah selesai sebelumnya.
+- **Skor:** 85 (gratis gas-only, API SIWE langsung, reward jelas, cukup wallet EVM)
+- **Source:** @airdropfind msg 130971
