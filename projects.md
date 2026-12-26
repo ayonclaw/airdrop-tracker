@@ -8370,3 +8370,11 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **Reward mechanics:** 1,500 supply free mint on Ink; SBT cap 30,000 (sbt null belum ada); aksi on-chain (mint/SBT) belum dibuka.
 - **Audit:** site greycirc.com live (TanStack Start), X @GreyCircc aktif; no contract yet (no mint). Free, gas-only.
 - **Script:** /home/ubuntu/scripts/greycirc/{gcapi.py,state_now.py}
+
+## Living Onchain — Premint List (drop 130961) — ✅ JOINED
+- **Date:** 2026-12-26 | **URL:** https://www.livingonchain.net/ | **Reward:** free mint 1,000 Living Citizens NFT di Ethereum, 1 per wallet, mint 28 Dec 2026 17:00 UTC (mint hanya di OpenSea) | **Source:** https://x.com/ciborro/status/2136661927111631236
+- **Wallet:** 0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D | **X:** @osbornrdx | **Visitor id:** ba273c94-93f1-4a48-a5d8-3c0af6e31d42
+- **State (API):** `GET /api/moments?v=<id>` → `{"pts":130,"list":true,"done":{"vb":true,"visit":true,"visits":1,"quiz":true,"xshare":true,"board":true,"follow":true,"list":true},"rank":18,"of":12316}` · `GET /api/premint` → `{"at":"2026-12-28T17:00:00.000Z","open":true,"close":"2026-12-26T22:59:00.000Z","account":"ciborro","tweet":"2123466507598360927","n":18154,"draw":null,"mint":null}` · tiket draw = `1+Math.min(3,Math.floor(pts/100))` = 2
+- **Aksi (HTTP):** `POST /api/mission {v,k}` untuk quiz/visit/xshare/board/follow · `POST /api/vote {v,kind:"battle",choice:"a"}` (+20) · `POST /api/premint {site:"",v,lang:"en",wallet,x}` (+50, balas `{"ok":true,"dup":false,"post":false,"pts":50}`)
+- **X:** follow @ciborro ✅ (tombol profil jadi "Setop ikuti @ciborro"), like ✅ + repost ✅ https://x.com/ciborro/status/2136661927111631236 (aria-label "30 Menyukai. Disukai" / "14 posting ulang. Diposting ulang") — script `~/.hermes/profiles/ayon/scripts/airdropfind/livingonchain_x.py`
+- **Catatan:** email reminder list (`/api/waitlist`) belum diisi — draw free spots diambil dari premint list; /api/waitlist/count = 16932.
