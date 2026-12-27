@@ -8287,6 +8287,7 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **Belum bisa (butuh aksi di app testnet):** deposit, mint, habitat, position, coreCrew, megaCrew (Turnkey embedded wallet — import wallet ribet, nilai 1pt)
 - **Cron:** LIBER Daily Check-in (09:22 WIB, no_agent, senyap kecuali ada perubahan) → scripts/liber/{liber_client.py,daily.sh}
 - **⚠️ 27 Des 2026: akun UNDER_REVIEW** — mutation `EventCheckIn` balas HTTP 403/FORBIDDEN dengan message `UNDER_REVIEW`; pesan UI: "This account is under review and cannot earn points right now." Check-in terakhir sukses 23 Des (UTC 02:23), 24–27 Des kosong. Poin 10, rank 45.204, streak 0. Client sudah di-patch agar tidak crash (sebelumnya `TypeError: 'NoneType' object is not subscriptable`), cron tetap aktif harian dan hanya bunyi saat status berubah / review lepas. Tidak ada endpoint appeal yang terlihat; kanal TG: t.me/Liber_App_Oiificial.
+- **⏳ AUTO-DROP (instruksi Rey 27 Des):** dipantau 5 hari — kalau sampai **1 Jan 2027 09:22 WIB** masih UNDER_REVIEW, `autodrop.py` otomatis menghapus cron `8007f8795205`, mengarsipkan `scripts/liber` + `liber_daily.sh` ke `_deleted/`, menandai section ini DROPPED, dan push tracker. Review lepas lebih cepat → cron check-in jalan normal lagi.
 - **Source:** @airdropfind msg 130805
 
 ## @airdropfind executor v2 — 22 Dec 2026 (run 15:03 WIB)
