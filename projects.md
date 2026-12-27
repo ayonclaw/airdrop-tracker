@@ -8434,3 +8434,17 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **Sisa (tidak diambil):** quest X `tw_daily_engage`, `tw_weekly_post`, `tw_weekly_qrt` (butuh tweet terverifikasi); semua one-time task sudah selesai sebelumnya.
 - **Skor:** 85 (gratis gas-only, API SIWE langsung, reward jelas, cukup wallet EVM)
 - **Source:** @airdropfind msg 130971
+
+## FLIQ.GG Early Access Whitelist (drop 130989) — ✅ DONE
+- **Date:** 2026-12-27 | **URL:** https://fliq.gg/free | **Reward:** early-access whitelist spot (NFT launchpad; pinned post copy: "The Curve Begins Today Supply: 8K Starting Price: $0.20 → $3.00", launch countdown 2026-12-27T22:00+03:00) | **Deadline (drop text):** 28 Dec 2026 02:00 WIB
+- **Wallet:** 0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D → **whitelist position 25286** — `POST https://fliq.gg/api/claim {"address":"0x8CCE…282D","quests":["follow","like","quote","reply"]}` → HTTP 200 `{"ok":true,"existing":false,"position":25286}`; re-POST → `{"ok":true,"existing":true,"position":25286}`
+- **Type:** self-report waitlist, browserless API. `main.js` holds `QUESTS = [follow, like, quote, reply]` (client-side state only), pinned post id `2137081626446250139`. No captcha, no wallet signature, no payment.
+- **X tasks (real, 27 Des 2026):**
+  - follow @fliqgg ✅ — CDP :9350, aria-label `Ikuti @fliqgg` → `Setop ikuti @fliqgg`
+  - like pinned post ✅ — aria-label `462 Menyukai. Menyukai` → `466 Menyukai. Disukai` (reload tetap `Disukai`)
+  - quote ✅ [x.com/osbornrdx/status/2137153045154955632](https://x.com/osbornrdx/status/2137153045154955632) — fxtwitter 200, quote → x.com/fliqgg/status/2137081626446250139
+  - reply ✅ [x.com/osbornrdx/status/2137153085973934534](https://x.com/osbornrdx/status/2137153085973934534) — fxtwitter 200, replying_to fliqgg 2137081626446250139
+- **Scripts:** `profiles/ayon/scripts/airdropfind/fliq_x.py` (HTTP GraphQL CreateTweet qid `SoVnbfCycZ7fERGCwpZkYA`), `fliq_x_ui.py` (CDP :9350 follow/like).
+- **Audit:** fliq.gg/free 200; X @fliqgg dibuat 30 Nov 2026 (27 hari), 3.120 followers; belum ada kontrak/mint; aksi hanya paste alamat EVM (tanpa tanda tangan/approval/deposit).
+- **Skor:** 80
+- **Source:** @airdropfind msg 130989
