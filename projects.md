@@ -8478,3 +8478,27 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **Script:** `/home/ubuntu/scripts/vperp/join_waitlist.py`
 - **Skor:** 84 (gratis 25, HTTP 20, reward 10, akses 10, timing 10, chain 7, risiko 2)
 - **Source:** @airdropfind msg 131004
+
+## Writ on GIWA Early Access (drop 131007) — ✅ DONE (300 WP, social pending server X API)
+- **Date:** 2026-12-28 | **URL:** https://writ.fi/r/BPBSSV (→ https://writ.fi/early?ref=BPBSSV) | **Reward:** Up to 950 Writ Points (WP) | **Source:** @airdropfind msg 131007
+- **Wallet:** 0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D — early-access code **2WEK58** (https://writ.fi/r/2WEK58), X linked **@osbornrdx**, articleOpened true
+- **Points:** **300 WP**, rank 30729 / 35928, `done: ["waitlist","testnet"]` (GET/POST https://writ.fi/api/early/me, /api/early/quests/*)
+- **SIWE login:** POST /api/early/nonce → EIP-191 personal_sign → POST /api/early/session (script `/home/ubuntu/scripts/writ/login.py`, cookies `~/.hermes/profiles/ayon/secrets/writ_cookies.txt`)
+- **Quest 100 WP (waitlist):** wallet joined early access
+- **Quest 200 WP (testnet, "Write your first option"):** on-chain GIWA Sepolia (chain 91342, RPC https://sepolia-rpc.giwa.io), contract WritOptions `0xca0470B69c5fb9f28C64d65228f3e4879b85b4F2`
+  - faucet USDC 2000 test USDC: tok `0x0b76264Bb1eD80e5FB219828464d0C809567e309` fn `faucet()` → tx `0x2f286ac2c4b21dcd5defa3d990fe163b5fea8778f0c0792535e73f05b436dec3` (block 45103298, gas 74378)
+  - approve 470 USDC: tx `0x50512855694f53e30dc2f826b574fced2db33c0d2f03141ecb84f05e8b46a30a` (block 45103497, gas 46343)
+  - RFQ GET `/api/rfq?writer=<addr>&isPut=true&strike=47000&qty=0.01&expiry=1798790400` → premium 6500225 (6.500225 USDC), collateral 470000000 (470 USDC) → `writeOption(quote, signature)` → tx `0x02bc4ce5f0281be2cc370e2048d07ac50cdf0bc77891f15540d257c9de3a36e2` (block 45103544, gas 278511), position id **259528** (`getWriterPositionIds` → [259528])
+  - Then POST `/api/early/quests/testnet` 200 → points 100 → 300. Script `/home/ubuntu/scripts/writ/write_option2.py`
+- **X actions done on @osbornrdx (28 Des 2026):**
+  - follow @Writ_Fi ✅
+  - like + repost announcement https://x.com/Writ_Fi/status/2116172950508327194 ✅
+  - like article post https://x.com/Writ_Fi/status/2117266416286007772 ✅ + answer "b" (fully collateralized on-chain options) submitted via POST `/api/early/quests/read_options_rewritten {"answer":"b"}` ✅
+  - like + repost + reply beta https://x.com/Writ_Fi/status/2125651614031556888 ✅ reply [x.com/osbornrdx/status/2137471783238504925](https://x.com/osbornrdx/status/2137471783238504925)
+  - like + repost + reply final wave https://x.com/Writ_Fi/status/2126617111686439122 ✅ reply [x.com/osbornrdx/status/2137475028879016008](https://x.com/osbornrdx/status/2137475028879016008)
+  - like + repost + reply Friday settlement https://x.com/Writ_Fi/status/2128972573333451264 ✅ reply [x.com/osbornrdx/status/2137475506270601529](https://x.com/osbornrdx/status/2137475506270601529)
+  - like + repost December settlements https://x.com/Writ_Fi/status/2133989079939195104 ✅
+  - standalone post ✅ [x.com/osbornrdx/status/2137472451634397384](https://x.com/osbornrdx/status/2137472451634397384) (invite link https://writ.fi/r/2WEK58)
+- **BLOCKED (server-side):** verifikasi quest sosial di Writ gagal sejak 28 Des 2026 — `POST /api/early/quests/repost_x` & `/post_x` → 503 `{"error":"X did not answer. Try again in a minute."}`; `follow_x` → 422 `We read new followers once a minute...`; OAuth read-check `/api/early/x/connect?check=article|announce|reply|settled|like` → redirect `https://writ.fi/early?x=likefailed` ("We could not check X just now"). Disebabkan API X dari sisi server Writ, bukan aksi kita (semua aksi X terbukti di x.com). Retry otomatis: cron **b52eb2fe6526** "Writ GIWA social retry" (`*/30 * * * *` WIB, no_agent, deliver telegram, senyap kecuali WP naik) → `/home/ubuntu/scripts/writ/retry_social.py` (state `airdropfind/output/writ_state.json`), wrapper `profiles/ayon/scripts/writ_retry.sh`.
+- **Scripts:** `/home/ubuntu/scripts/writ/` — `login.py`, `q.py`, `x_lib.py`, `x_do.py` (like/repost/reply via JS click), `x_post.py`, `x_read.py`, `x_recent.py`, `xoauth_debug.py`, `write_option2.py`, `retry_social.py`
+- **Skor:** 3
