@@ -8519,3 +8519,21 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **Reward evidence:** docs.rocx.io (200, 190,930 B; /llms.txt 200) = "Web3 identity and reputation layer", "Proof of Activity", "Active Energy" (non-transferable offchain participation unit), "Reputation Layer". No token, no supply, no claim path; legal disclaimer: registration "does not guarantee verification ... Active Energy, Reputation, ranking, payment, token distribution, or financial return".
 - **Signals:** RDAP rocx.io registration 2026-05-27 (transfer 2026-08-19), registrant org "CUBE A"; X @RocX_official; Telegram t.me/rocx_official; docs.rocx.io live.
 - **Skor:** 77 (gratis 25, HTTP/API 20, reward 4, akses 10, timing 10, chain 5, risiko 3) → <80, skip diam-diam (tidak dilaporkan)
+
+
+## PinkSoINK — Whitelist (drop 131010) — ✅ DONE <!-- aydrop:done -->
+- **Date:** 2026-12-28 | **URL:** https://pinkonink.xyz/whitelist | **Reward:** free mint — 666 pinks gratis dari 1.111 supply, 1/wallet, mint date TBA (Ink chain) | **Source:** @airdropfind msg 131010
+- **Wallet:** 0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D | **X:** @osbornrdx
+- **Hasil:** `POST https://pinkonink.xyz/api/whitelist` body `{"x":"osbornrdx","wallet":"0x8CCE…282D","token":"<Turnstile>"}` → **HTTP 200 `{"ok":true}`**; verifikasi ulang → **`{"ok":true,"again":true}`** (wallet tersimpan dengan handle @osbornrdx)
+- **Gate server:** Turnstile sitekey `0x4AAAAAAG9HXvDfDcheTL_6` (disolve via CapSolver `AntiTurnstileTaskProxyLess`, $7.41 saldo; sidecar :8877 TIMEOUT 60s/150s, browser headful sendiri tidak dapat token) + wallet wajib punya ≥3 transaksi di Ink (wallet 0x8CCE…282D: nonce 10, saldo 0.00000886 ETH di Ink). Gate X di sisi klien saja (localStorage `pink-steps` = like+repost+medby).
+- **X actions (browser, @osbornrdx):** follow @pinksonink ✅ (`Setop ikuti @pinksonink`) · follow @medby147 ✅ (`Setop ikuti @medby147`) · like ✅ (`490 Menyukai. Disukai`) + repost ✅ (`424 posting ulang. Diposting ulang`) pada https://x.com/pinksonink/status/2137344434362884509
+- **Audit:** pinkonink.xyz HTTP 200; RDAP registration 2026-12-22 (umur 6 hari, Namecheap/CF); Ink RPC rpc-gel.inkonchain.com OK; NO PAID (tidak ada deposit/bayar).
+- **Scripts:** `profiles/ayon/scripts/pinkonink/{join_http.py, join.py, x_act.py, x_like.py, x_check.py, x_check2.py}`
+- **Skor:** 93 (gratis 25, HTTP 20, reward 18, akses 10, timing 10, chain 8, risiko 2)
+
+## Leadaura — Waitlist (drop 131011) — ⏳ PAUSED (retry cron) <!-- aydrop:open -->
+- **Date:** 2026-12-28 | **URL:** https://leadaura.xyz/ | **Reward:** free mint — 1.000 King Robots on Robinhood Chain (GTD → FCFS → public, max 10/wallet, mint date TBA) | **Source:** @airdropfind msg 131011
+- **X:** follow @LeadauraNFT ✅ (`Setop ikuti @LeadauraNFT`)
+- **Blocker:** form submit = `POST https://script.google.com/macros/s/AKfycbzfNQu0Sud-H3fYV0sj1_ZtZ97_mysmg877zmZSJF9B2slBxUVpS45U2bPFuOZV15Takg/exec` (text/plain JSON `{timestamp,x_username:"@osbornrdx",wallet:"0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D",tweet_link:"",telegram_username:"",waitlist_number:"",invite_code:""}`) → **`{"ok":false,"error":"Waitlist is paused. Follow @LeadauraNFT for reopening."}`**. Tidak ada captcha/signature; gate X hanya client-side.
+- **Auto retry:** cron **44e37022dabb** "Leadaura waitlist retry" (`*/30 * * * *`, no_agent, deliver `telegram:-1004385996895:170`) → `profiles/ayon/scripts/leadaura_join.sh` → `profiles/ayon/scripts/leadaura/join_waitlist.py`; state `profiles/ayon/scripts/leadaura/state.json`; SENYAP sampai endpoint balas `ok:true`, lalu lapor sekali.
+- **Audit:** leadaura.xyz HTTP 200 (1.7 MB HTML, form inline); RDAP registration 2026-12-14 (Spaceship); NO PAID.
