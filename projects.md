@@ -8448,3 +8448,22 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **Audit:** fliq.gg/free 200; X @fliqgg dibuat 30 Nov 2026 (27 hari), 3.120 followers; belum ada kontrak/mint; aksi hanya paste alamat EVM (tanpa tanda tangan/approval/deposit).
 - **Skor:** 80
 - **Source:** @airdropfind msg 130989
+
+## UNX — Undernet eXlies Whitelist Application (drop 130998) — ✅ DONE
+- **Date:** 2026-12-28 | **URL:** https://unx.zone/apply | **Reward:** UNX whitelist ("pass"); free mint on Ink, supply 1.221 | **Source:** @airdropfind msg 130998
+- **Wallet:** 0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D — saved via `POST /api/apply/wallet` → `{"wallet":"0x8cce57930bc7dfcb133f5d34889d362cb1bc282d"}`
+- **Applicant:** id 1720, @osbornrdx (name Osborn) — stage `submitted`, status `under_review`, submittedAt `2026-12-28T02:20:21.143Z`, attemptsLeft 3
+- **Pass URL:** https://unx.zone/pass/1720-tNdJTTpx87GC ("@osbornrdx's UNX pass"; screenshot `/home/ubuntu/airdrop/proof/130998_unx_pass.png`)
+- **Flow (full HTTP, no browser for OAuth/interview/verify):** Connect X → Interview → Tasks → Review
+  - X OAuth2: `GET https://unx.zone/api/apply/x/start` → x.com authorize page (authCode di HTML) → `POST https://api.x.com/2/oauth2/authorize` body `approval=true&code=<authCode>&consent_flow=web_consent` + header `authorization: Bearer <public>`, `x-csrf-token: <ct0>`, `x-twitter-auth-type: OAuth2Session` → redirect_uri callback → session cookie (disimpan di `~/.hermes/profiles/ayon/secrets/unx_cookies.json`, mode 600)
+  - Interview "Nineteen": 3 soal (120 detik/soal), SSE `POST /api/apply/interview/answer {text, meta:{thinkSec,pastedChars,tabAways,awaySec}}`, soal dari `POST /api/apply/interview/start {lang, client}`. Selesai, `interview.completed=true`. Catatan: 1 jawaban terkirim ganda karena `write_file` menolak menimpa `ans.txt` — interviewer menegur copy-paste lalu lanjut, interview tetap selesai.
+  - Tasks verify `POST /api/apply/tasks/verify {taskId, confirm}`: id 1 follow @unxdotzone → `verified`, id 4 quote → `verified`, id 2 like → `self_reported`, id 5 reply → `self_reported`. Teks quote dari `POST /api/apply/tasks/quote`.
+- **X actions (@osbornrdx, 28 Des 2026):**
+  - follow @unxdotzone ✅ (browser, tombol "Ikuti" → "Mengikuti")
+  - like https://x.com/unxdotzone/status/2137072989560791104 ✅ (aria-label `1200 Menyukai. Menyukai` → `1201 Menyukai. Disukai`)
+  - quote ✅ [x.com/osbornrdx/status/2137372187355119821](https://x.com/osbornrdx/status/2137372187355119821) — "Nineteen interviewed me and I'm still the only one not sure I passed. @unxdotzone" (fxtwitter 200, quote → x.com/unxdotzone/status/2137072989560791104)
+  - reply ✅ [x.com/osbornrdx/status/2137371930831532210](https://x.com/osbornrdx/status/2137371930831532210) — fxtwitter 200, replying_to unxdotzone
+- **Scripts:** `profiles/ayon/scripts/unx/{unx_apply.py, unx_interview.py, unx_answer.py, x_follow_like.py, x_like_reply2.py, x_quote_post.py}`
+- **Audit:** unx.zone Next.js (Railway); free mint on Ink (supply 1.221); semua gratis, tanpa deposit/pembayaran; pass page publik; tidak ada tanda tangan wallet (cukup X OAuth + isi interview)
+- **Skor:** 87 (gratis 25, HTTP 20, reward 14, akses 8, timing 10, chain 6, risiko 4)
+- **Source:** @airdropfind msg 130998
