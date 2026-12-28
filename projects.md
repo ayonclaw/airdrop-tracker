@@ -8467,3 +8467,14 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **Audit:** unx.zone Next.js (Railway); free mint on Ink (supply 1.221); semua gratis, tanpa deposit/pembayaran; pass page publik; tidak ada tanda tangan wallet (cukup X OAuth + isi interview)
 - **Skor:** 87 (gratis 25, HTTP 20, reward 14, akses 8, timing 10, chain 6, risiko 4)
 - **Source:** @airdropfind msg 130998
+
+## VPERP — Mainnet Waitlist (drop 131004) — ✅ DONE
+- **Date:** 2026-12-28 | **URL:** https://vperp.io/waitlist | **Reward:** akses Mainnet Closed Alpha (Januari 2027) — perp DEX on-chain "VPERP Core" | **Source:** @airdropfind msg 131004
+- **Wallet:** 0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D (auth_method `wallet`, notify_email `ai***@gmail.com`)
+- **Hasil:** `POST /api/v1/waitlist/register/wallet` → `{"ok":true,"is_new":true}`; entry_id **26014**, display_no **36014**, effective_display_no 36014, current_released_no 10000, status `waiting`, share_code **bvjcb8**, release_cadence `weekly`
+- **Flow (full HTTP, no browser, no tx):** `POST https://vperp.io/api/v1/waitlist/challenge {wallet_address, purpose:"register"}` → EIP-191 personal_sign (eth_account) → `POST /api/v1/waitlist/register/wallet {challenge_id, signature, notify_email}`; readback `GET /api/v1/waitlist/me` → `registered:true`, status `waiting`
+- **Site state:** `GET /api/v1/waitlist/bootstrap` → `turnstile_site_key:null` (tanpa captcha), `social_gate_mode:"off"`, `restricted:false`, `release_cadence:"weekly"`, `priority_quota.shared_full:true`
+- **Audit:** vperp.io HTTP 200; domain vperp.io terdaftar 2026-10-31 (RDAP); SPA TanStack/Vite; tidak ada aksi on-chain/kontrak; NO PAID (signature saja)
+- **Script:** `/home/ubuntu/scripts/vperp/join_waitlist.py`
+- **Skor:** 84 (gratis 25, HTTP 20, reward 10, akses 10, timing 10, chain 7, risiko 2)
+- **Source:** @airdropfind msg 131004
