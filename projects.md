@@ -8537,3 +8537,16 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **Blocker:** form submit = `POST https://script.google.com/macros/s/AKfycbzfNQu0Sud-H3fYV0sj1_ZtZ97_mysmg877zmZSJF9B2slBxUVpS45U2bPFuOZV15Takg/exec` (text/plain JSON `{timestamp,x_username:"@osbornrdx",wallet:"0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D",tweet_link:"",telegram_username:"",waitlist_number:"",invite_code:""}`) → **`{"ok":false,"error":"Waitlist is paused. Follow @LeadauraNFT for reopening."}`**. Tidak ada captcha/signature; gate X hanya client-side.
 - **Auto retry:** cron **44e37022dabb** "Leadaura waitlist retry" (`*/30 * * * *`, no_agent, deliver `telegram:-1004385996895:170`) → `profiles/ayon/scripts/leadaura_join.sh` → `profiles/ayon/scripts/leadaura/join_waitlist.py`; state `profiles/ayon/scripts/leadaura/state.json`; SENYAP sampai endpoint balas `ok:true`, lalu lapor sekali.
 - **Audit:** leadaura.xyz HTTP 200 (1.7 MB HTML, form inline); RDAP registration 2026-12-14 (Spaceship); NO PAID.
+
+## Ringtopia — Whitelist (drop 131012) — ✅ DONE (whitelist saved, skor 90) <!-- aydrop:done -->
+- **Date:** 2026-12-29 | **URL:** https://www.rigtopianft.xyz/#whitelist | **Reward:** whitelist for 1,000 NFT supply — mint price/date TBA | **Source:** @airdropfind msg 131012 (source tweet https://x.com/RigtopiaNFT/status/2134986698849427933)
+- **Site:** single-page HTML (1.07 MB, inline fonts/CSS/JS), pixel-art offshore rig theme. No captcha, no wallet signature. Backend = Google Apps Script web app `https://script.google.com/macros/s/AKfycbzgn06BgQhroPD753JmTTKFa12Tu0ab3v9JzhlD9u_tobivDXb1xUNc6BJsZC7xMqU/exec` (POST text/plain JSON).
+- **Gate:** UI checkboxes for X follow + like + repost are client-side only (`chkFollow`, `chkLike`, `chkRt`); payload `{x:"@osbornrdx",wallet:"0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D",followed:true,liked:true,reposted:true,at:"<ISO>"}`.
+- **X actions (@osbornrdx, 29 Des 2026):**
+  - follow @RigtopiaNFT ✅ (v1.1 `friendships/create.json` 200 → `friendships/show` following=true)
+  - like ✅ GraphQL `FavoriteTweet` 200 `{"data":{"favorite_tweet":"Done"}}` — x.com/RigtopiaNFT/status/2134986698849427933
+  - repost ✅ UI headless Chromium (`281 posting ulang. Posting ulang` → `282 posting ulang. Diposting ulang`)
+- **Submit:** POST Apps Script → HTTP 200 `{"success":true,"message":"Whitelist entry saved"}`
+- **Scripts:** `/home/ubuntu/scripts/ringtopia/x_act.py` (HTTP follow + like, verify), `rt_browser.py` (repost via UI), `submit.py` (whitelist form POST)
+- **Audit:** rigtopianft.xyz HTTP 200; NO PAID.
+- **Skor:** 90
