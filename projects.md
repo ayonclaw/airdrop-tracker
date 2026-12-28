@@ -8550,3 +8550,13 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **Scripts:** `/home/ubuntu/scripts/ringtopia/x_act.py` (HTTP follow + like, verify), `rt_browser.py` (repost via UI), `submit.py` (whitelist form POST)
 - **Audit:** rigtopianft.xyz HTTP 200; NO PAID.
 - **Skor:** 90
+
+## Numen Testnet — Light Wallet Submission (drop 131014) — ✅ DONE-SUBMIT (X+wallet locked, NO Light attached; skor 80) <!-- aydrop:done -->
+- **Date:** 2026-12-29 | **URL:** https://testnet.numen.cash | **Reward:** Light holder perks on Numen testnet (GIWA Sepolia 91342) — XP "has no value", Light = badge + room/priority perks | **Source:** @airdropfind msg 131014
+- **Flow (HTTP + 1 browser OAuth click):** `POST /chat/x/start` → X OAuth2 (PKCE, client_id `dVYxVExTVTNwems2NzNuYXVIeWM6MTpjaQ`, callback `/chat/x/callback`) → frontend exchanges xticket (`POST /chat/x/session`) → `POST /chat/x/nonce {xsession,address}` → EIP-191 personal_sign → `POST /chat/x/link` → `POST /chat/x/lock-nonce` → sign → `POST /chat/x/lock` → `GET /chat/profiles/<wallet>`.
+- **Result:** X `@osbornrdx` (userId 374505265) linked to wallet `0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D`; `POST /chat/x/lock` → `locked: true`; profile public `GET /chat/profiles/0x8cce57930bc7dfcb133f5d34889d362cb1bc282d` → `{"handle":"osbornrdx","locked":true,"card":{"state":"unlit"}}`.
+- **⚠️ NO LIGHT:** `lightClaimed: false`, `lightWallet: null`, `lightClaimable: false`, `card.state: "unlit"` — X account @osbornrdx is not among the 666 Light holders (#384 Numen waitlist was never completed because numen.cash is gated: `/api/session|/api/me|/api/config|/api/light` = 503 `SITE_GATE_KEY is required`; `GET numen.cash/api/waitlist` = `{"lit":612,"of":666,"applied":11067,"known":"live"}`). Testnet `/666-light` page: "The 666 lights are still asleep. They awaken with mainnet." Keepsake ("My Light" card) is mintable only when the wallet holds a Light.
+- **What remains:** Light is only assigned by Numen ("Lights are called from people who use numen testnet" — wave two open); no claim endpoint exists on testnet. Profile is ready and locked for when/if a Light is called.
+- **Script:** `/home/ubuntu/scripts/airdropfind/numen_submit.py` (Playwright chromium headless-shell, X cookies `secrets/x_cookies_netscape_new.txt`, local sign via `/usr/bin/python3` eth_account with `airdrop_00`), `/home/ubuntu/scripts/airdropfind/numen_view.py` (state viewer).
+- **Audit:** testnet.numen.cash HTTP 200; NO PAID (off-chain signature only, zero gas); GIWA Sepolia chain 91342.
+- **Skor:** 80 (gratis 25 · HTTP/API 20 · reward 5 · akses 10 · timing 10 · chain 10 · risiko 0 → 80)
