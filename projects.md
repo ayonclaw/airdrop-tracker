@@ -5865,6 +5865,7 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **Status:** ⚠️ PARTIAL — 6/6 X tasks completed with proof links. Wallet submission blocked by Cloudflare Turnstile managed challenge (IP reputation). Requires CloakBrowser from residential IP or manual browser with CF challenge bypass.
 
 ### #438 Moolies Whitelist (moolies.xyz) — 2,000 supply · PFP NFT on Ethereum (msg 128850) — ✅ DONE <!-- aydrop:done -->
+- **2026-12-29:** domain lama moolies.xyz mati → situs baru https://moolieshq.xyz (2,000 owls, Robinhood Chain). Halaman OG: "Applications are closed." Aplikasi #438 (ref `6adeb9c3964be8dc`) tetap PENDING, tidak ada window apply baru.
 - **Date:** 2026-10-26 | **URL:** https://www.moolies.xyz | **Reward:** Guaranteed whitelist spot for mint access | **Source:** @airdropfind drop 128850 | **X:** [@moolieshq](https://x.com/moolieshq) | **Track:** waitlist
 - **Type:** Type 4 (BROWSERLESS-FIRST → MCP Chrome) — Next.js SPA with on-page form: wallet address + X handle + reply link + 3 self-attest task toggles (Follow, Retweet, Reply) + checkbox + submit.
 - **Tasks + proof (@osbornrdx, MCP Chrome CDP, all verified):**
