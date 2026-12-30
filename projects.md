@@ -8584,3 +8584,11 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **Stack:** halaman statis + Supabase project `agfbjchnjrfvqamjkibb` (publishable key di inline script), auth `provider=x` PKCE, RPC `join_waitlist(p_ref)` / `get_my_waitlist`. Points: signup 300, follow 100, share 100, invite 200. Verifikasi misi lewat edge function `verify-mission`.
 - **Jalur yang dicoba:** OAuth2 PKCE penuh lewat HTTP (cookie X @osbornrdx valid) — authorize → halaman consent tampil → POST `x.com/i/oauth2/authorize` → X balas "Ada kesalahan teknis / Anda tidak dapat memberikan akses ke Aplikasi Anda". Ini penolakan X untuk app OAuth pihak ketiga (pola sama Cathereum), bukan bug cookie. RPC tanpa sesi: 401 permission denied; `external.twitter=false` di Supabase settings.
 - **Kesimpulan:** gate = login X interaktif dari device Rey; tidak bisa diotomasi dari VPS. `output/skipped/131055.txt`.
+
+## Roblox Surfens — GTD Free Mint (drop 131059) — ✅ GTD FORM SUBMITTED 31 Des 2026
+- **Date:** 2026-12-31 | **URL:** https://surfens.fun/gtd/ | **Reward:** free mint 1,111 NFT "Ink Runners" di Ink (`$SURF` token fair launch 30 Des 14:00 UTC) | **Source:** x.com/RobloxSurfensIn/status/2137567419451183260
+- **Alokasi:** 1,111 supply — Team 11 · GTD 500 (max 1/wallet) · FCFS 400 (max 2) · Public 200 (max 5). 4 lane GTD: form 200 spot · leaderboard game 150 · giveaway/collab 100 · hold 1M+ $SURF 50. Mint date TBA.
+- **Eksekusi:** Google Form `docs.google.com/forms/d/e/1FAIpQLSesVYtXel4EMSkqbiayugKGlAFU2TPGyYX_o8IrSEJnVEdmdw/formResponse` — POST 200 (73.6 KB) dengan wallet `0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D`, x `@osbornrdx`, proof `x.com/RobloxSurfensIn/status/2137567419451183260`, score kosong.
+- **X:** follow @RobloxSurfensIn ✅ (`friendships/create` 200, show following=true) · like source post ✅ (`FavoriteTweet` Done) · repost ✅ (`CreateRetweet` 200) · quote ❌ 2x `226 AuthorizationError` (anti-bot CreateTweet; pakai intent URL browser kalau perlu).
+- **Skor:** 82 (gratis 25 · HTTP 20 · reward 14 · akses 9 · timing 8 · chain 5 (Ink) · risiko 1 — akun X dibuat 28 Des 2026, 2 hari) → di atas threshold, GTD submitted.
+- **Script:** `/home/ubuntu/scripts/airdropfind/x_act_surfens.py`
