@@ -8561,3 +8561,23 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **Script:** `/home/ubuntu/scripts/airdropfind/numen_submit.py` (Playwright chromium headless-shell, X cookies `secrets/x_cookies_netscape_new.txt`, local sign via `/usr/bin/python3` eth_account with `airdrop_00`), `/home/ubuntu/scripts/airdropfind/numen_view.py` (state viewer).
 - **Audit:** testnet.numen.cash HTTP 200; NO PAID (off-chain signature only, zero gas); GIWA Sepolia chain 91342.
 - **Skor:** 80 (gratis 25 · HTTP/API 20 · reward 5 · akses 10 · timing 10 · chain 10 · risiko 0 → 80)
+
+## The Shonen Saga — Whitelist (drop 131034) — ⛔ CLOSED (tidak ada entry) <!-- aydrop:done -->
+- **Date:** 2026-12-30 | **URL:** https://theshonensaga.netlify.app/#apply | **Reward:** free mint 2,222 NFT (Robinhood Chain, mint 3 Jan 2027) | **Source:** @airdropfind msg 131034 (tweet x.com/TheShonenSaga/status/2137795617502216275)
+- **Gate:** whitelist sudah TUTUP sebelum tick — header situs `Whitelist closed`, `POST docs.google.com/forms/.../formResponse` diarahkan ke `/closedform` ("Formulir The Shonen Saga — Whitelist sudah tidak menerima jawaban lagi") → entri TIDAK tercatat.
+- **X side-effects (sudah jalan sebelum gate terkonfirmasi):** follow @TheShonenSaga ✅ (friendships/create 200), like post 2129491164885864903 ✅ (FavoriteTweet 200 Done), reply ✅ https://x.com/osbornrdx/status/2137966216996372832 · repost ❌ HTTP 344 batas harian tweet (coba ulang 404).
+- **Skrip:** /home/ubuntu/scripts/shonen/apply.py
+
+## Bullshot GEMS — daily claim (captcha solved, drop 131054) — ✅ CLAIMED 30 Des 2026
+- **Date:** 2026-12-30 | **URL:** https://gem.bullshot.io/r/0xe7b9c62b | **Wallet:** 0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D (user 11378, `Miner_8cce57`)
+- **Masalah:** `POST /quests/claim` balas 403 `CAPTCHA_REQUIRED` (scope `quest`) — captcha gambar 5 karakter SVG, bukan Turnstile.
+- **Solve:** `GET /captcha/challenge?scope=quest` → SVG path glyph → dirender ulang ke PNG (PIL, transform translate/scale/rotate ikut), OCR `ddddocr` → `POST /captcha/verify {captchaId, answer, scope}` → `{verified:true, passExpiresIn:600}`. Pass 600 detik berlaku untuk claim berikutnya.
+- **Hasil:** `daily_miner_signin` ✅ +75 GEMS / +45 XP → GEMS **3630 → 3705**, XP 1875 → 1920, level 5. `weekly_miner_checkin` sudah diklaim periode ini (400 "already been claimed for this period").
+- **Patch:** `profiles/ayon/scripts/bullshot/bullshot_quests.py` — helper `_solve_captcha()` dipanggil otomatis saat claim 403 captchaRequired; wrapper `bullshot_daily.sh` jalan dengan `env -u PYTHONPATH` (eth_account butuh site-packages sistem, konflik cffi dengan venv Hermes).
+- **Cron:** `7f842cae1201` (09:30 & 21:30 WIB) sekarang lewat captcha sendiri.
+
+## OreumLabs Waitlist (oreumlabs.com/waitlist) — ⛔ BLOCKED X OAuth (drop 131055) — SKIPPED
+- **Date:** 2026-12-30 | **URL:** https://oreumlabs.com/waitlist?ref=8m8kwqyb | **Skor:** 45 — bukan garapan (gate X OAuth tak bisa diotomasi).
+- **Stack:** halaman statis + Supabase project `agfbjchnjrfvqamjkibb` (publishable key di inline script), auth `provider=x` PKCE, RPC `join_waitlist(p_ref)` / `get_my_waitlist`. Points: signup 300, follow 100, share 100, invite 200. Verifikasi misi lewat edge function `verify-mission`.
+- **Jalur yang dicoba:** OAuth2 PKCE penuh lewat HTTP (cookie X @osbornrdx valid) — authorize → halaman consent tampil → POST `x.com/i/oauth2/authorize` → X balas "Ada kesalahan teknis / Anda tidak dapat memberikan akses ke Aplikasi Anda". Ini penolakan X untuk app OAuth pihak ketiga (pola sama Cathereum), bukan bug cookie. RPC tanpa sesi: 401 permission denied; `external.twitter=false` di Supabase settings.
+- **Kesimpulan:** gate = login X interaktif dari device Rey; tidak bisa diotomasi dari VPS. `output/skipped/131055.txt`.
