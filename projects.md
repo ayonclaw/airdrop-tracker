@@ -8329,7 +8329,10 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **✅ Sealed:** line code **ESK-HH3L3**, face `vex`, invites 0, score 0, tier Inside, `approved:false` (admin approve manual). Handle + wallet **tetap di device** (server hanya simpan code+face — copy situs: "Handle and wallet stay on this device").
 - **✅ X tasks:** follow @EseKtfui ✅ (Setop ikuti) · like tweet 2133856247728296447 ✅ (192→193 Disukai) · quote [x.com/osbornrdx/status/2135918301389955517](https://x.com/osbornrdx/status/2135918301389955517) · reply [x.com/osbornrdx/status/2135918216425935353](https://x.com/osbornrdx/status/2135918216425935353)
 - **Audit:** domain e-sektor.online dibuat 2026-12-17 (Spaceship), X @EseKtfui dibuat 3 Des 2026 (214 followers), app di-generate grok-app-builder. Kontrak belum ada.
-- **Script:** /home/ubuntu/scripts/esektor/{seal.py,xfinal.py,xfollow.py,verify.py}
+- **RESUBMIT 30 Des (drop 131056):** semua applicant diminta submit ulang (eligible: ≥5 tx Ink Chain · organic on-chain · wallet ownership). Line baru di-seal **ESK-FN8NT** (face vex, tier Inside, approved:false) via server fn `lines.functions-CHaeFNy6.js` (`m.c({data:{face,handle,wallet,note,captcha}})` — reCAPTCHA v2 sitekey `6Ldf008uAAAAANDuJNw_qxyrBIC7M3It0MMuvsrf`, sidecar :8877 gagal → solved via CapSolver, cost $0.0018).
+- **✅ X fresh tasks (post 2137944542649135571):** like ✅ (105→106 Disukai) · quote [x.com/osbornrdx/status/2138237450514505810](https://x.com/osbornrdx/status/2138237450514505810) · reply [x.com/osbornrdx/status/2138236087491571894](https://x.com/osbornrdx/status/2138236087491571894) · follow @EseKtfui = sudah (Setop ikuti).
+- **Mint LIVE 30 Des:** kontrak NFT Ink `0xda156c01718a4cb995140ba276b348c153e89d4b` (ERC721SeaDrop, Ink chain 57073), SeaDrop `0x00005EA00Ac477B1030CE78506496e8C2dE24bf5`. getPublicDrop: mintPrice **0.00325 ETH**, start 2026-12-30 12:10 UTC (19:10 WIB), end 2027-01-01 12:10 UTC, max 10/wallet, feeBps 1000. totalSupply 133→153 dari maxSupply 677 (jalan). Wallet 0x8CCE…282D: minted 0, nonce Ink 10 (syarat ≥5 tx terpenuhi), saldo Ink **0.00000888 ETH** (tidak cukup bayar mint → NO PAID, tidak mint).
+- **Script:** /home/ubuntu/scripts/esektor/{seal.py,xfinal.py,xfollow.py,verify.py} + resubmit_x.py, seal_capsolver.py
 
 ---
 
