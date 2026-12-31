@@ -22,6 +22,7 @@
 - **Status:** ✅ DONE — daily claimed + 1 Pear Post submitted.
 - **Update 2026-12-03 09:55 WIB:** daily streak claimed via `pear_daily.py` follow-up (Privy/X OAuth login needed re-auth — session was `401 UNAUTHENTICATED`; fixed with per-page CDP `Network.setUserAgentOverride` UA Chrome desktop, then real-mouse click on `Izinkan aplikasi`). Streak **1 → 2 days** (cycleDay 1 → 2), claim **+81 pearls**, `claimedToday: true`, `lastClaimYmd: 2026-12-03`. Endpoint `GET https://temp.pear.trade/api/streak` = proof.
 - **Update 2026-12-22 09:5x WIB:** pear_daily.py fixed login (x.com 403 → per-page CDP Network.setUserAgentOverride + client hints). Daily claimed: streak 0 → **1d** (cycleDay 1/7), **+75 pearls**, balance 21.388 → **21.463**; claimedToday true, lastClaimYmd 2026-12-22 (longest 36d).
+- **Update 2026-12-31 09:50 WIB:** `pear_daily.py` (pw-venv python, `env -u PYTHONPATH`) claim sukses — streak **9d → 10d** (cycleDay 2/7), **+129 pearls**, balance 22.529 → **22.658**, claimedToday true. Exit 0, senyap.
 - **Last run (2026-11-25 09:xx WIB):** daily claim ✅ — streak 2d → 3d, points 19.499 → 19.586 (+87), rank #14087.
 
 ## Squeekchain Squeek NFT Stake (Sepolia) — ✅ STAKED <!-- aydrop:done -->
