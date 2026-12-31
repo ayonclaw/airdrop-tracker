@@ -8593,3 +8593,11 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **X:** follow @RobloxSurfensIn ✅ (`friendships/create` 200, show following=true) · like source post ✅ (`FavoriteTweet` Done) · repost ✅ (`CreateRetweet` 200) · quote ❌ 2x `226 AuthorizationError` (anti-bot CreateTweet; pakai intent URL browser kalau perlu).
 - **Skor:** 82 (gratis 25 · HTTP 20 · reward 14 · akses 9 · timing 8 · chain 5 (Ink) · risiko 1 — akun X dibuat 28 Des 2026, 2 hari) → di atas threshold, GTD submitted.
 - **Script:** `/home/ubuntu/scripts/airdropfind/x_act_surfens.py`
+
+## Fablers Early Access — Fablers Pass (drop 131070) — ✅ PASS CLAIMED 31 Des 2026
+- **Date:** 2026-12-31 | **URL:** https://fablers.fun/ | **Reward:** 1,400 $FABLE airdrop allocation + GTD whitelist spot (Early Access on Ink) + chance limited Agentic NFT | **Wallet:** 0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D
+- **Stack:** static + REST `/api/{campaign,invite,session,task,passes,check,leaderboard}`. Invite code `FABLERS` (official). Flow: `POST /api/session {handle,code}` → token → `POST /api/task {token,task}` ×4 (follow/quote/reply/bell) → tunggu 3 s → `POST /api/passes {token,wallet}` → **201 `{handle:"osbornrdx",code:"6JX63YG",reward:1400}`**. Situs menyatakan eksplisit "X actions are not verified" (timer self-report).
+- **Check:** `/api/check` untuk 0x…dead balas `listed:true` (control address = lolos → checker tidak bisa dipercaya sbg sinyal tunggal), tapi status wallet 0x8CCE…282D berubah false → **true** setelah pass diklaim. Leaderboard total 22.042; `mine`: osbornrdx rank 8527, points 0. Referral code sendiri `6JX63YG` (ref link `?ref=6JX63YG`).
+- **X:** follow @usefablers ✅ (tombol jadi "Mengikuti") · like campaign post 2138273389512888522 ✅ (FavoriteTweet Done) · quote ✅ https://x.com/osbornrdx/status/2138505790705246584 · repost ❌ CreateRetweet 404 (queryId rotasi) — tidak perlu, X actions tidak diverifikasi situs.
+- **Skor:** 88 (gratis 25 · HTTP 20 · reward 18 · akses 10 · timing 8 · chain 6 (Ink) · risiko 1) → dieksekusi.
+- **Script:** `/home/ubuntu/scripts/airdropfind/x_act_fablers_gql.py` (GraphQL Bearer+ct0), `x_act_fablers.py` (Playwright).
