@@ -8616,3 +8616,10 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **Stack:** static + `POST /api/apply` JSON `{handle, wallet, followed}` → **202 `{"accepted":true}`**. Satu aplikasi per X + wallet.
 - **X:** follow @Thekroovs ✅ (UI button → "Mengikuti"; GraphQL FollowUser queryId lama 404) · like pinned post ✅ (`favorite_tweet: Done`) · repost ❌ 226 AuthorizationError.
 - **Skor:** 25+20+8+10+5+4+2 = 74 (di bawah threshold 80; dikerjakan karena caption pola "Submit X username → Submit EVM address → Done" = prioritas).
+
+## Got Inked (gotinked.xyz) — whitelist
+- **Date:** 2026-12-31 | **URL:** https://gotinked.xyz/whitelist | **Wallet:** 0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D | **Source:** x.com/GotInkedNFT/status/2137461263592743268
+- **Reward:** whitelist 888 NFT (mint price/date TBA), quote post = GTD chance.
+- **Stack:** POST /api/whitelist JSON {username,quote,wallet} -> {"ok":true,"quote":true}. Situs self-report (follow/like/repost/comment di-klik manual di UI, tidak diverifikasi server).
+- **Done:** quote post https://x.com/osbornrdx/status/2138692813802094923 (intent/post + klik tombol, dicek api.fxtwitter), reply di pinned post (ada di halaman), follow @GotInkedNFT. Like/repost: klik tidak mengubah state (aria-label tetap 'Menyukai', menu repost kosong) = BELUM.
+- **Skor:** 77 (lolos karena caption pola complete-task/submit-address).
