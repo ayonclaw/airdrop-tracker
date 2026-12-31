@@ -8609,3 +8609,10 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **Temuan verifikasi (penting):** `follow` + `like` DITERIMA dengan `url:""` (tanpa pengecekan). `quote` butuh URL post sendiri (diterima https://x.com/osbornrdx/status/2138568800639623591). `reply` menerima URL tweet APAPUN milik handle sendiri — bukan reply ke post proyek; dipakai https://x.com/osbornrdx/status/2129491164885864903. Semua task = self-report.
 - **Status X proyek:** post 2138245885343776983 sekarang 404; `api.fxtwitter.com/xonsfamily` → 404 "User not found" (akun hilang/suspend) padahal situs masih hidup + hitung mundur aktif. Quote post kita (2138568800639623591) live tapi `quote: None` (post sumber hilang).
 - **Skor:** 82 (gratis 25 · HTTP 20 · reward 10 · akses 10 · timing 10 · chain 5 X Layer · risiko 2).
+
+## KROOVS Guest List — GTD application (drop 131076) — ✅ APPLIED 31 Des 2026
+- **Date:** 2026-12-31 | **URL:** https://kroovs.club/guest-list | **Wallet:** 0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D | **Source:** x.com/thekroovs/status/2137950001989120180
+- **Reward:** GTD mint spot di Robinhood Chain (4663) — "Applying doesn't guarantee a GTD spot", supply/date belum diumumkan ("Coming soon").
+- **Stack:** static + `POST /api/apply` JSON `{handle, wallet, followed}` → **202 `{"accepted":true}`**. Satu aplikasi per X + wallet.
+- **X:** follow @Thekroovs ✅ (UI button → "Mengikuti"; GraphQL FollowUser queryId lama 404) · like pinned post ✅ (`favorite_tweet: Done`) · repost ❌ 226 AuthorizationError.
+- **Skor:** 25+20+8+10+5+4+2 = 74 (di bawah threshold 80; dikerjakan karena caption pola "Submit X username → Submit EVM address → Done" = prioritas).
