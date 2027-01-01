@@ -8623,3 +8623,10 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **Stack:** POST /api/whitelist JSON {username,quote,wallet} -> {"ok":true,"quote":true}. Situs self-report (follow/like/repost/comment di-klik manual di UI, tidak diverifikasi server).
 - **Done:** quote post https://x.com/osbornrdx/status/2138692813802094923 (intent/post + klik tombol, dicek api.fxtwitter), reply di pinned post (ada di halaman), follow @GotInkedNFT. Like/repost: klik tidak mengubah state (aria-label tetap 'Menyukai', menu repost kosong) = BELUM.
 - **Skor:** 77 (lolos karena caption pola complete-task/submit-address).
+
+## Dow Protocol Daily Check-in — daily-lane (cron ae1d1bb41582) - 2027-01-01
+- **URL:** https://app.dowprotocol.com/points | **Chain:** BSC 56 | **Reward:** XP check-in (cycle 7 hari: 10/20/30/40/50/60/70 XP), badge per 10k XP
+- **Auth (HTTP, tanpa browser):** POST points-api.dowprotocol.com/api/v1/auth/nonce {wallet_address, chain_type:"evm", chain_id:"56"} -> EIP-191 sign -> POST /api/v1/auth/verify -> Bearer access_token (disimpan di secrets/dow_points_token.txt).
+- **Check-in flow:** GET /api/v1/points/experience/check-in/intent -> {checkInId, utcDay, chainId:56, contractAddress 0x04C84a2C061b9f0bc739b78C2219eb3e7F8d29be} -> tx checkIn(bytes32) (selector 0x4662d1dd, DailyCheckIn verified Sourcify, cuma emit CheckedIn, gas est 23.845) -> POST /api/v1/points/experience/check-in {check_in_id, tx_hash}. Error map: check_in_tx_used / invalid_check_in / check_in_day_changed / check_in_unavailable.
+- **Akun:** wallet 0x8CCE...282D, lifetimeXp 0, claimedToday false, streak 0, invite code LAGRR.
+- **Status:** BLOCKED GAS — wallet 00 balance 0 BNB (butuh ~0.000003 BNB = 60k gas @ 0.05 gwei). Semua 11 wallet airdrop + 500 galleria + funder chainfarm = 0 BNB; hanya wallet agentic baw 0x888d...29a1 = 0.000316 BNB (bukan wallet akun Dow ini). Script /home/ubuntu/scripts/dow/dow_daily.py + profiles/ayon/scripts/dow_daily.sh, cron ae1d1bb41582 (08:40 WIB, no_agent) — cair otomatis begitu wallet 00 ada BNB.
