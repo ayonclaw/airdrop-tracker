@@ -8630,3 +8630,11 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - **Check-in flow:** GET /api/v1/points/experience/check-in/intent -> {checkInId, utcDay, chainId:56, contractAddress 0x04C84a2C061b9f0bc739b78C2219eb3e7F8d29be} -> tx checkIn(bytes32) (selector 0x4662d1dd, DailyCheckIn verified Sourcify, cuma emit CheckedIn, gas est 23.845) -> POST /api/v1/points/experience/check-in {check_in_id, tx_hash}. Error map: check_in_tx_used / invalid_check_in / check_in_day_changed / check_in_unavailable.
 - **Akun:** wallet 0x8CCE...282D, lifetimeXp 0, claimedToday false, streak 0, invite code LAGRR.
 - **Status:** BLOCKED GAS — wallet 00 balance 0 BNB (butuh ~0.000003 BNB = 60k gas @ 0.05 gwei). Semua 11 wallet airdrop + 500 galleria + funder chainfarm = 0 BNB; hanya wallet agentic baw 0x888d...29a1 = 0.000316 BNB (bukan wallet akun Dow ini). Script /home/ubuntu/scripts/dow/dow_daily.py + profiles/ayon/scripts/dow_daily.sh, cron ae1d1bb41582 (08:40 WIB, no_agent) — cair otomatis begitu wallet 00 ada BNB.
+
+## 131100 — VANTINK (Ink chain, 333 supply, free mint) ✅ WL submitted
+- Sumber: airdropfind 131100 (2027-01-01) — https://x.com/Vantinkxyz
+- Register: https://docs.google.com/forms/d/e/1FAIpQLSfBJRQJK9PWgjp9h5264fXFcPp1YJ6oN5lsqUxeIV4zdXH-Cg/viewform
+- Form: 3 pertanyaan wajib — Vantink / Address Inkchain / Username. Free mint 333, chain Ink (chain 57073), mint date TBA, kontrak belum terbit.
+- Aksi (HTTP, curl direct Google Form, tanpa browser): entry.811644362=Vantink, entry.2113509376=0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D, entry.1796177455=osbornrdx + fbzx/fvv/pageHistory/submissionTimestamp → HTTP 200, "Jawaban Anda telah direkam."
+- X @Vantinkxyz: 331 followers, 4 tweets (akun baru). Tidak ada tugas X tertulis di form.
+- Status: whichlist DONE — tunggu pengumuman mint di X.
