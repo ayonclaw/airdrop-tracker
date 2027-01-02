@@ -8639,3 +8639,12 @@ Squeekchain Genesis whitelist (squeekchain.com/genesis/i/dycban4j) — ✅ DONE 
 - Aksi (HTTP, curl direct Google Form, tanpa browser): entry.811644362=Vantink, entry.2113509376=0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D, entry.1796177455=osbornrdx + fbzx/fvv/pageHistory/submissionTimestamp → HTTP 200, "Jawaban Anda telah direkam."
 - X @Vantinkxyz: 331 followers, 4 tweets (akun baru). Tidak ada tugas X tertulis di form.
 - Status: whichlist DONE — tunggu pengumuman mint di X.
+
+## Cryptown Whitelist — WL claimed (drop 131116) — ✅ WL CLAIMED 2 Jan 2027
+- **Date:** 2027-01-02 | **URL:** https://cryptown.net/#door | **Wallet:** 0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D | **Source:** x.com/thecryptown/status/2139033288216129766
+- **Reward:** WL spot Cryptown — browser game top-down "five gangs, one rule" coming to Robinhood Chain (4663); clue supply "ten thousand portraits"; GTD setelah selesaikan job pertama di game (belum diambil).
+- **Stack:** static + REST `/list/{me,did,claim,gtd,reset}`. Auth X OAuth2 PKCE (client WUgwWVBQRWVXSzMxQjE4MlQ3VVM6MTpjaQ, scope tweet.read users.read). Flow penuh lewat HTTP: /auth/x → halaman consent X (ada `authCode`) → POST `x.com/i/api/2/oauth2/authorize` {7 param OAuth + code=authCode + approval:true, header x-csrf-token ct0 + Bearer publik} → 200 {redirect_uri} → callback → cookie `__Host-fc` → /list/me in:true @osbornrdx.
+- **Eksekusi:** `POST list/did` {k:follow|like|repost|comment,url} → t semua true; `POST list/claim` {wallet 0x8CCE…282D} → wl:true. `/list/me` final: `{"in":true,"name":"osbornrdx","t":{"follow":true,"repost":true,"like":true,"comment":true},"wallet":"0x8CCE57930bC7dfcB133F5D34889D362cb1BC282D","wl":true,"gtd":false,"jobs":0}`. Tasks = self-report (server tidak verifikasi X — `did {k:"follow"}` langsung diterima tanpa follow).
+- **X:** follow @thecryptown ✅ (klik 'Ikuti' → 'Mengikuti') · like ✅ (FavoriteTweet 200 Done; label '379 Menyukai. Disukai') · repost ✅ (dialog 'Posting ulang'; label '342 posting ulang. Diposting ulang') · reply+tag 2 frens ✅ https://x.com/osbornrdx/status/2139312489783607521.
+- **Skor:** 81 (gratis 25 · HTTP 18 · reward 12 · akses 10 · timing 9 · chain 5 (Robinhood 4663) · risiko 2 — domain reg 30 Des 2026, akun X dibuat 30 Des 2026, 813→843 follower, tweet 324 likes/282 RT).
+- **Script:** /home/ubuntu/scripts/airdropfind/cryptown_wl.py
